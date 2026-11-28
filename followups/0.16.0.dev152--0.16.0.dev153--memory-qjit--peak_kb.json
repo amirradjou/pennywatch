@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev152..catalyst-0.16.0.dev153/memory/qjit/peak_kb",
+ "name": "0.16.0.dev152--0.16.0.dev153--memory-qjit--peak_kb",
+ "before": "0.16.0.dev152",
+ "after": "0.16.0.dev153",
+ "cell": "memory/qjit",
+ "metric": "peak_kb",
+ "first": {
+  "before": 1406880,
+  "after": 1394372,
+  "change_pct": -0.889059479131127
+ },
+ "second": {
+  "before": 1406880,
+  "after": 1395140,
+  "change_pct": -0.8344706016149209,
+  "host": "AMD EPYC 9V45 96-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": null,
+ "problems": [],
+ "run": "46175090851",
+ "recorded_at": "2026-11-28T18:30:47+00:00"
+}

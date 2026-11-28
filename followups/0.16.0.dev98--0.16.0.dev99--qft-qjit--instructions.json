@@ -1,0 +1,248 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev98..catalyst-0.16.0.dev99/qft/qjit/instructions",
+ "name": "0.16.0.dev98--0.16.0.dev99--qft-qjit--instructions",
+ "before": "0.16.0.dev98",
+ "after": "0.16.0.dev99",
+ "cell": "qft/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 2797571057,
+  "after": 2486203893,
+  "change_pct": -11.129910828213148
+ },
+ "second": {
+  "before": 2797781115,
+  "after": 2485746630,
+  "change_pct": -11.152926986570213,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "qft/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev98",
+   "runs": [
+    2797848350,
+    2797526398,
+    2797805750
+   ],
+   "net": 2797805750
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev99",
+   "runs": [
+    2485865334,
+    2485992541,
+    2485860513
+   ],
+   "net": 2485865334
+  },
+  "packages": [
+   "idna 3.19 ? 3.20",
+   "pennylane-catalyst 0.16.0.dev98 ? 0.16.0.dev99"
+  ],
+  "python_functions": [
+   [
+    "~:<method 'rstrip' of 'str' objects>",
+    10938,
+    378
+   ],
+   [
+    "<frozen importlib._bootstrap>:__enter__",
+    9697,
+    193
+   ],
+   [
+    "<frozen importlib._bootstrap>:__exit__",
+    9697,
+    193
+   ],
+   [
+    "<frozen importlib._bootstrap>:__init__",
+    9685,
+    181
+   ],
+   [
+    "~:<built-in method _imp.acquire_lock>",
+    9697,
+    193
+   ],
+   [
+    "~:<built-in method _imp.release_lock>",
+    9697,
+    193
+   ],
+   [
+    "~:<method 'rpartition' of 'str' objects>",
+    8665,
+    217
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    17834,
+    10090
+   ],
+   [
+    "~:<method 'get' of 'dict' objects>",
+    12095,
+    5759
+   ],
+   [
+    "<frozen importlib._bootstrap>:_verbose_message",
+    5450,
+    170
+   ],
+   [
+    "<frozen importlib._bootstrap_external>:_path_join",
+    5440,
+    160
+   ],
+   [
+    "~:<method 'join' of 'str' objects>",
+    6025,
+    745
+   ],
+   [
+    "<frozen importlib._bootstrap_external>:_find_parent_path_names",
+    4299,
+    75
+   ],
+   [
+    "<frozen importlib._bootstrap_external>:_get_parent_path",
+    4299,
+    75
+   ],
+   [
+    "<frozen importlib._bootstrap_external>:_recalculate",
+    4299,
+    75
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    492712681,
+    355421036
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    210306040,
+    132255988
+   ],
+   [
+    "__tls_get_addr",
+    62505661,
+    43262074
+   ],
+   [
+    "_Unwind_Find_FDE",
+    4318895,
+    80566
+   ],
+   [
+    "_PyType_Lookup",
+    17521498,
+    13601119
+   ],
+   [
+    "PyObject_GC_Del",
+    9678308,
+    5875929
+   ],
+   [
+    "_PyUnicode_JoinArray",
+    4550337,
+    1229457
+   ],
+   [
+    "_PyObject_GC_New",
+    9771944,
+    6559646
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    6826418,
+    3957017
+   ],
+   [
+    "PyObject_Vectorcall",
+    6451440,
+    3679440
+   ],
+   [
+    "PyUnicode_New",
+    5444063,
+    2912282
+   ],
+   [
+    "_dl_find_object",
+    2201489,
+    40540
+   ],
+   [
+    "__gxx_personality_v0",
+    2187417,
+    42624
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    4894051,
+    2813999
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    11702626,
+    9779368
+   ]
+  ],
+  "candidates": {
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "MCMs are allowed in special symbolic rules (#3231)",
+     "pull_request": 3231,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3231"
+    },
+    {
+     "score": 0,
+     "subject": "Fix: decomposition rule wire args (#3237)",
+     "pull_request": 3237,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3237"
+    },
+    {
+     "score": 0,
+     "subject": "Fix - 'fixed-decomps' and 'alt-decomps' behaviour in 'graph-decomposition' (#3230)",
+     "pull_request": 3230,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3230"
+    },
+    {
+     "score": 0,
+     "subject": "Do not cache available params during --adjoint-lowering (#3233)",
+     "pull_request": 3233,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3233"
+    },
+    {
+     "score": 0,
+     "subject": "Fix 'runtime_artifacts' walk performance   (#3219)",
+     "pull_request": 3219,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3219"
+    },
+    {
+     "score": 0,
+     "subject": "Decompose Trotter Ops with numeric Hamiltonians as hybrid args (#3235)",
+     "pull_request": 3235,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3235"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane-catalyst": 6
+  },
+  "bisect": null
+ },
+ "problems": [],
+ "run": "46175090851",
+ "recorded_at": "2026-11-28T18:30:47+00:00"
+}
