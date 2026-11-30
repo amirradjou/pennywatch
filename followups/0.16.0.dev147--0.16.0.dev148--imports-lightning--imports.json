@@ -1,0 +1,430 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev147..catalyst-0.16.0.dev148/imports/lightning/imports",
+ "name": "0.16.0.dev147--0.16.0.dev148--imports-lightning--imports",
+ "before": "0.16.0.dev147",
+ "after": "0.16.0.dev148",
+ "cell": "imports/lightning",
+ "metric": "imports",
+ "first": {
+  "before": 8160804064,
+  "after": 8233216306,
+  "change_pct": 0.887317492640637
+ },
+ "second": {
+  "before": 8153523930,
+  "after": 8232602318,
+  "change_pct": 0.9698676140391238,
+  "host": "AMD EPYC 7763 64-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "qft/lightning",
+  "metric": "imports",
+  "before": {
+   "stack": "catalyst-0.16.0.dev147",
+   "runs": [
+    8153562574,
+    8152618704,
+    8153030874
+   ],
+   "net": 8153030874
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev148",
+   "runs": [
+    8232580014,
+    8231322955,
+    8231093193
+   ],
+   "net": 8231322955
+  },
+  "packages": [
+   "certifi 2026.10.23 ? 2026.11.20",
+   "pennylane 0.46.0.dev154 ? 0.46.0.dev159",
+   "pennylane-catalyst 0.16.0.dev147 ? 0.16.0.dev148"
+  ],
+  "python_functions": [
+   [
+    "pennylane/data/data_manager/progress/_default.py",
+    57618,
+    744
+   ],
+   [
+    "pennylane/estimator/ops/op_math/controlled_ops.py",
+    857,
+    51056
+   ],
+   [
+    "pennylane/templates/subroutines/qchem/fermionic_double_excitation.py",
+    34362,
+    820
+   ],
+   [
+    "pennylane/templates/subroutines/arithmetic/semi_adder.py",
+    1788,
+    29600
+   ],
+   [
+    "pennylane/capture/flatfn.py",
+    314540,
+    321831
+   ],
+   [
+    "pennylane/qchem/integrals.py",
+    42655,
+    45139
+   ],
+   [
+    "pennylane/ops/op_math/decompositions/ross_selinger.py",
+    250,
+    2688
+   ],
+   [
+    "pennylane/core/pauli.py",
+    113966,
+    111593
+   ],
+   [
+    "pennylane/ops/qubit/parametric_ops_multi_qubit.py",
+    6258,
+    8454
+   ],
+   [
+    "pennylane/ops/qubit/qchem_ops.py",
+    4009,
+    5418
+   ],
+   [
+    "pennylane/ops/qubit/non_parametric_ops.py",
+    11176,
+    12460
+   ],
+   [
+    "pennylane/templates/subroutines/select_thc.py",
+    922,
+    2203
+   ],
+   [
+    "pennylane/templates/subroutines/arithmetic/signed_out_multiplier.py",
+    2579,
+    1388
+   ],
+   [
+    "pennylane/templates/subroutines/controlled_sequence.py",
+    676,
+    1787
+   ],
+   [
+    "pennylane/io/qualtran_io.py",
+    1005,
+    0
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    5095494742,
+    5139975139
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    1157461188,
+    1173289446
+   ],
+   [
+    "__tls_get_addr",
+    339915668,
+    345177672
+   ],
+   [
+    "__memset_avx2_unaligned_erms",
+    89606396,
+    90882810
+   ],
+   [
+    "_PyType_Lookup",
+    60137771,
+    61351913
+   ],
+   [
+    "_PyObject_GC_New",
+    43140334,
+    44192602
+   ],
+   [
+    "PyObject_GC_Del",
+    36751469,
+    37711508
+   ],
+   [
+    "PySequence_Tuple",
+    9230885,
+    10087414
+   ],
+   [
+    "_int_malloc",
+    69306726,
+    70113308
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    42044160,
+    42807039
+   ],
+   [
+    "PyLong_FromLong",
+    11535118,
+    12141434
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    19742347,
+    20178577
+   ],
+   [
+    "PyObject_GetAttr",
+    14744247,
+    15170049
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    20521941,
+    20865527
+   ],
+   [
+    "_PyObject_GetMethod",
+    8598324,
+    8880149
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 30806,
+     "subject": "Displaying decomposition rules - Arithmetic and core subroutines (#10419)",
+     "pull_request": 10419,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10419"
+    },
+    {
+     "score": 11349,
+     "subject": "Update 'ChangeOpBasis' to only accept operator inputs (#10511)",
+     "pull_request": 10511,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10511"
+    },
+    {
+     "score": 5713,
+     "subject": "Remove the graph decomp toggles (#10510)",
+     "pull_request": 10510,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10510"
+    },
+    {
+     "score": 3458,
+     "subject": "Easy ty fixes (#10540)",
+     "pull_request": 10540,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10540"
+    },
+    {
+     "score": 2240,
+     "subject": "Port CPhaseShift to Operator2 (#10494)",
+     "pull_request": 10494,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10494"
+    },
+    {
+     "score": 2158,
+     "subject": "Avoid 'work_wires' being discarded by single-control-wire decompositions (#10455)",
+     "pull_request": 10455,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10455"
+    },
+    {
+     "score": 1202,
+     "subject": "Remove PyQuil and Qualtran interoperability from qp.io (#10498)",
+     "pull_request": 10498,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10498"
+    },
+    {
+     "score": 1111,
+     "subject": "Register two decomps for 'ControlledSequence' (#10529)",
+     "pull_request": 10529,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10529"
+    },
+    {
+     "score": 874,
+     "subject": "Display adjoint, controlled and pow rules to single-qubit parametric op decompositions (#10435)",
+     "pull_request": 10435,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10435"
+    },
+    {
+     "score": 207,
+     "subject": "Four improvements to 'TrotterVibronic' (#10450)",
+     "pull_request": 10450,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10450"
+    },
+    {
+     "score": 132,
+     "subject": "Custom Barrier primitive (#10413)",
+     "pull_request": 10413,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10413"
+    },
+    {
+     "score": 122,
+     "subject": "Non-JAX cleanup for QSVT (#10216)",
+     "pull_request": 10216,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10216"
+    },
+    {
+     "score": 110,
+     "subject": "update backline doc for peer= config (#10530)",
+     "pull_request": 10530,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10530"
+    },
+    {
+     "score": 94,
+     "subject": "Fix precision loss of Givens decomposition close to identity (#10518)",
+     "pull_request": 10518,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10518"
+    },
+    {
+     "score": 63,
+     "subject": "making PPM-QROM 'capture=True'-compatible (#10501)",
+     "pull_request": 10501,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10501"
+    },
+    {
+     "score": 34,
+     "subject": "Label analyze levels as 'After <pass>' (#10493)",
+     "pull_request": 10493,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10493"
+    },
+    {
+     "score": 0,
+     "subject": "Bump soupsieve from 2.8.3 to 4.0 (#10524)",
+     "pull_request": 10524,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10524"
+    },
+    {
+     "score": 0,
+     "subject": "Update test durations (#10487)",
+     "pull_request": 10487,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10487"
+    },
+    {
+     "score": 0,
+     "subject": "Bump tornado from 6.6 to 6.6.1 (#10532)",
+     "pull_request": 10532,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10532"
+    },
+    {
+     "score": 0,
+     "subject": "Bump virtualenv from 21.14.5 to 21.14.13 (#10526)",
+     "pull_request": 10526,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10526"
+    },
+    {
+     "score": 0,
+     "subject": "Bump certifi from 2026.1.4 to 2026.10.18 (#10527)",
+     "pull_request": 10527,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10527"
+    },
+    {
+     "score": 0,
+     "subject": "Fix Barrier changelog PR link (#10539)",
+     "pull_request": 10539,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10539"
+    },
+    {
+     "score": 0,
+     "subject": "Add ty dev dependency and configure tool (#10537)",
+     "pull_request": 10537,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10537"
+    },
+    {
+     "score": 0,
+     "subject": "Bump aiohttp from 3.13.3 to 3.14.4 (#10538)",
+     "pull_request": 10538,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10538"
+    },
+    {
+     "score": 0,
+     "subject": "Fix Catalyst single-control spelling (#10548)",
+     "pull_request": 10548,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10548"
+    },
+    {
+     "score": 0,
+     "subject": "Bump fsspec from 2026.1.0 to 2026.6.0 (#10544)",
+     "pull_request": 10544,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10544"
+    },
+    {
+     "score": 0,
+     "subject": "Bump urllib3 from 2.7.0 to 2.8.0 (#10545)",
+     "pull_request": 10545,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10545"
+    },
+    {
+     "score": 0,
+     "subject": "Bump black from 26.3.1 to 26.10.1 (#10543)",
+     "pull_request": 10543,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10543"
+    },
+    {
+     "score": 0,
+     "subject": "Bump multidict from 6.7.1 to 6.9.1 (#10546)",
+     "pull_request": 10546,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10546"
+    },
+    {
+     "score": 0,
+     "subject": "Switch to trusted publishing (#10513)",
+     "pull_request": 10513,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10513"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Remove reference to the graph toggle (Bump PL to 158) (#3473)",
+     "pull_request": 3473,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3473"
+    },
+    {
+     "score": 0,
+     "subject": "[Bump Dep PL-159] Update Catalyst tests for preserved ChangeOpBasis (#3499)",
+     "pull_request": 3499,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3499"
+    },
+    {
+     "score": 0,
+     "subject": "Add 'qref.cast' op to cast between static/dynamic register sizes (#3506)",
+     "pull_request": 3506,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3506"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 32,
+   "pennylane-catalyst": 3
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "c6517112f9251b4898678dc25b4da11542122a28",
+     "before": 8179013497,
+     "after": 8239014590,
+     "pull_request": 10511,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10511",
+     "subject": "Update 'ChangeOpBasis' to only accept operator inputs (#10511)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 6,
+   "stopped": false,
+   "pennylane_alone": 8239032679,
+   "pennylane_share": 1.0984738673634182
+  }
+ },
+ "problems": [],
+ "run": "46517264074",
+ "recorded_at": "2026-11-30T21:56:42+00:00"
+}
