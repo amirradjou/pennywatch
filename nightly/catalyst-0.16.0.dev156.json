@@ -1,0 +1,1283 @@
+{
+ "schema": 2,
+ "started_at": "2026-12-02T05:53:42+00:00",
+ "finished_at": "2026-12-02T06:29:02+00:00",
+ "pennywatch": {
+  "commit": "38a8ca0c1631aa4554edb60fb410b2367e7c48fb",
+  "dirty": false,
+  "harness_sha256": "91a8ffa95635abbfdd96e162c9c960734cb9bc5634acf6d18113d778f08f2382"
+ },
+ "image": {
+  "tag": "pennywatch-image:91b0bb206da3",
+  "valgrind": "valgrind-3.24.0",
+  "gcc": "14.2.0",
+  "python": "Python 3.12.16",
+  "libc": "ldd (Debian GLIBC 2.41-12+deb13u4) 2.41"
+ },
+ "host": {
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "logical_cpus": 4,
+  "kernel": "7.0.0-1018-aws",
+  "github_actions": true
+ },
+ "stack": {
+  "id": "catalyst-0.16.0.dev156",
+  "lock_sha256": "99780f079b9f4aa8e171468d43bc74801f6b928a114ad681eeb60073f6bedabc",
+  "pennylane": "0.46.0.dev161",
+  "pennylane-lightning": "0.46.0.dev41",
+  "pennylane-catalyst": "0.16.0.dev156",
+  "pennylane-lightning-kokkos": null,
+  "packages": {
+   "appdirs": "1.4.4",
+   "autograd": "1.8.0",
+   "autoray": "0.8.10",
+   "cachetools": "8.0.4",
+   "certifi": "2026.11.20",
+   "charset-normalizer": "3.5.3",
+   "diastatic-malt": "2.15.3",
+   "gast": "0.7.0",
+   "idna": "3.20",
+   "immutabledict": "4.3.1",
+   "jax": "0.7.1",
+   "jaxlib": "0.7.1",
+   "ml-dtypes": "0.7.0",
+   "networkx": "3.7",
+   "numpy": "2.5.5",
+   "opt-einsum": "3.4.0",
+   "ordered-set": "4.1.0",
+   "packaging": "26.4",
+   "pennylane": "0.46.0.dev161",
+   "pennylane-catalyst": "0.16.0.dev156",
+   "pennylane-lightning": "0.46.0.dev41",
+   "requests": "2.34.2",
+   "rustworkx": "0.18.1",
+   "scipy": "1.18.1",
+   "scipy-openblas32": "0.3.31.188.0",
+   "termcolor": "3.3.0",
+   "typing-extensions": "4.16.0",
+   "urllib3": "2.8.0",
+   "xdsl": "0.63.0",
+   "xdsl-jax": "0.5.2"
+  }
+ },
+ "unavailable": {
+  "grover/qjit": "exit 137: killed, most likely at the 3g limit",
+  "trotter/qjit": "TypeError: The given operator must be a PennyLane ~.Sum or ~.SProd, got JitTracer<AbstractOperator()>",
+  "variational/qjit": "NotImplementedError"
+ },
+ "repeats": 3,
+ "cpus": 2,
+ "cells": [
+  {
+   "circuit": "qft",
+   "backend": "default",
+   "wires": 18,
+   "rounds": 1,
+   "name": "qft/default",
+   "gates": {
+    "top": {
+     "gates": 5,
+     "depth": 5
+    },
+    "device": {
+     "gates": 721,
+     "depth": 145
+    }
+   },
+   "wall_s": [
+    1.0044470610000076,
+    0.9937940529999878,
+    0.9992988260000288,
+    1.0154577600000039,
+    0.9890063080000004,
+    0.9975227439999799,
+    1.0468778960000122,
+    0.9944825200000196,
+    0.9906309400000168,
+    0.9853203289999897
+   ],
+   "compile_s": 6.180000013955578e-07,
+   "max_rss_kb": 283676,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8191201326,
+    "runs": [
+     8191201326
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 8237406978,
+    "runs": [
+     8237418232,
+     8237406978,
+     8237289829
+    ],
+    "spread_pct": 0.0015587793627646596,
+    "noise": 128403,
+    "processes": {
+     "python": 8237418232,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      8300605850,
+      8237418232
+     ]
+    ],
+    "delta": 63187618,
+    "delta_pct": 0.7670803669350462,
+    "noise": 100000,
+    "noise_ratio": 631.87618,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "qft",
+   "backend": "lightning",
+   "wires": 18,
+   "rounds": 1,
+   "name": "qft/lightning",
+   "gates": {
+    "top": {
+     "gates": 5,
+     "depth": 5
+    },
+    "device": {
+     "gates": 721,
+     "depth": 145
+    }
+   },
+   "wall_s": [
+    0.19041989800001602,
+    0.18460755099999915,
+    0.18525541200000362,
+    0.18553590800001984,
+    0.18489810399995577,
+    0.22772899800003188,
+    0.18486758499994949,
+    0.1853938140000082,
+    0.18562043100001802,
+    0.1850906480000276
+   ],
+   "compile_s": 5.719999762732186e-07,
+   "max_rss_kb": 275996,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8235606139,
+    "runs": [
+     8235606139
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 2344466531,
+    "runs": [
+     2345358502,
+     2343425908,
+     2344466531
+    ],
+    "spread_pct": 0.08243214285407942,
+    "noise": 1932594,
+    "processes": {
+     "python": 2345358502,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      2360292260,
+      2345358502
+     ]
+    ],
+    "delta": 14933758,
+    "delta_pct": 0.6367366859806408,
+    "noise": 230000,
+    "noise_ratio": 64.92938260869565,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "qft",
+   "backend": "qjit",
+   "wires": 18,
+   "rounds": 1,
+   "name": "qft/qjit",
+   "gates": {
+    "top": {
+     "gates": 5,
+     "depth": 5
+    },
+    "device": {
+     "gates": 721,
+     "depth": 145
+    },
+    "qjit": {
+     "gates": 729,
+     "depth": 145
+    }
+   },
+   "wall_s": [
+    0.0957153220000464,
+    0.09189218100004837,
+    0.0924913410000272,
+    0.09300337399997716,
+    0.09336649299996225,
+    0.09325192000000015,
+    0.09350673300002654,
+    0.09317040000001953,
+    0.09347493500001747,
+    0.09281925200002661
+   ],
+   "compile_s": 0.5496716360000278,
+   "max_rss_kb": 369580,
+   "max_rss_children_kb": 350744,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 10879305587,
+    "runs": [
+     10879305587
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 4501395065,
+    "runs": [
+     4501903764,
+     4501395065,
+     4501102400
+    ],
+    "spread_pct": 0.017802569835091778,
+    "noise": 801364,
+    "processes": {
+     "python": 3761309593,
+     "compiler": 740594171,
+     "linker": 101167152,
+     "other": 0
+    }
+   },
+   "compile": {
+    "net": 3220069121,
+    "runs": [
+     3220618640,
+     3220069121,
+     3219707754
+    ],
+    "spread_pct": 0.028287777863511273,
+    "noise": 910886,
+    "compiler_process": [
+     740594171,
+     740593345,
+     740593916
+    ]
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      4554275827,
+      4501903764
+     ]
+    ],
+    "delta": 52372063,
+    "delta_pct": 1.1633314647638477,
+    "noise": 710000,
+    "noise_ratio": 73.7634690140845,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "grover",
+   "backend": "default",
+   "wires": 18,
+   "rounds": 12,
+   "name": "grover/default",
+   "gates": {
+    "top": {
+     "gates": 282,
+     "depth": 73
+    },
+    "device": {
+     "gates": 726,
+     "depth": 109
+    }
+   },
+   "wall_s": [
+    0.8796442020000086,
+    0.8685781479999832,
+    0.8753300479999666,
+    0.86982350400001,
+    0.8724895089999904,
+    0.8832988879999562,
+    0.8806791349999799,
+    0.8756791280000016,
+    0.8726466210000012,
+    0.8733985360000247
+   ],
+   "compile_s": 9.259999842470279e-07,
+   "max_rss_kb": 284776,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8191201326,
+    "runs": [
+     8191201326
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 6342637230,
+    "runs": [
+     6342637230,
+     6342886490,
+     6342250274
+    ],
+    "spread_pct": 0.010030780209070856,
+    "noise": 636216,
+    "processes": {
+     "python": 6342637230,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      6405272706,
+      6342637230
+     ]
+    ],
+    "delta": 62635476,
+    "delta_pct": 0.9875304818591998,
+    "noise": 100000,
+    "noise_ratio": 626.35476,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "grover",
+   "backend": "lightning",
+   "wires": 18,
+   "rounds": 12,
+   "name": "grover/lightning",
+   "gates": {
+    "top": {
+     "gates": 282,
+     "depth": 73
+    },
+    "device": {
+     "gates": 726,
+     "depth": 109
+    }
+   },
+   "wall_s": [
+    0.15157074000001103,
+    0.14737626500004808,
+    0.14733636699997987,
+    0.14725856000001158,
+    0.14761777299997902,
+    0.14746020100000123,
+    0.14869344100003445,
+    0.14789782400004015,
+    0.14797895199995992,
+    0.1477513419999923
+   ],
+   "compile_s": 9.660000159783522e-07,
+   "max_rss_kb": 276328,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8235606139,
+    "runs": [
+     8235606139
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 1516778391,
+    "runs": [
+     1517071571,
+     1516556155,
+     1516778391
+    ],
+    "spread_pct": 0.03398096933990405,
+    "noise": 515416,
+    "processes": {
+     "python": 1517071571,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      1531981578,
+      1517071571
+     ]
+    ],
+    "delta": 14910007,
+    "delta_pct": 0.9828150026021415,
+    "noise": 230000,
+    "noise_ratio": 64.82611739130435,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "trotter",
+   "backend": "default",
+   "wires": 18,
+   "rounds": 4,
+   "name": "trotter/default",
+   "gates": {
+    "top": {
+     "gates": 1,
+     "depth": 1
+    },
+    "device": {
+     "gates": 280,
+     "depth": 144
+    }
+   },
+   "wall_s": [
+    0.404865400999995,
+    0.39877038800000264,
+    0.3975875700000415,
+    0.3988073559999634,
+    0.3939536500000145,
+    0.39821933700000045,
+    0.40309632299999976,
+    0.3978294209999831,
+    0.39977999599994973,
+    0.3970270190000065
+   ],
+   "compile_s": 8.479999564769969e-07,
+   "max_rss_kb": 284524,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8191201326,
+    "runs": [
+     8191201326
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 3108838842,
+    "runs": [
+     3108838842,
+     3109631849,
+     3108741325
+    ],
+    "spread_pct": 0.028644907158555118,
+    "noise": 890524,
+    "processes": {
+     "python": 3108838842,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 3,
+    "pairs": [
+     [
+      3133935678,
+      3108838842
+     ]
+    ],
+    "delta": 25096836,
+    "delta_pct": 0.8072736245103823,
+    "noise": 100000,
+    "noise_ratio": 250.96836,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "trotter",
+   "backend": "lightning",
+   "wires": 18,
+   "rounds": 4,
+   "name": "trotter/lightning",
+   "gates": {
+    "top": {
+     "gates": 1,
+     "depth": 1
+    },
+    "device": {
+     "gates": 568,
+     "depth": 160
+    }
+   },
+   "wall_s": [
+    0.3994893930000103,
+    0.392359440000007,
+    0.3931462890000148,
+    0.39142173499999444,
+    0.39535304800000404,
+    0.3936958589999904,
+    0.39320758700000624,
+    0.3938543330000357,
+    0.3937692169999991,
+    0.43792831299998625
+   ],
+   "compile_s": 7.339999683608767e-07,
+   "max_rss_kb": 276828,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8235606139,
+    "runs": [
+     8235606139
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 4357034818,
+    "runs": [
+     4357034818,
+     4355441624,
+     4357563119
+    ],
+    "spread_pct": 0.04869125652233886,
+    "noise": 2121495,
+    "processes": {
+     "python": 4357034818,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 6,
+    "pairs": [
+     [
+      4372193580,
+      4357034818
+     ]
+    ],
+    "delta": 15158762,
+    "delta_pct": 0.3479146399605384,
+    "noise": 230000,
+    "noise_ratio": 65.90766086956522,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "qpe",
+   "backend": "default",
+   "wires": 12,
+   "rounds": 3,
+   "name": "qpe/default",
+   "gates": {
+    "top": {
+     "gates": 8,
+     "depth": 8
+    },
+    "device": {
+     "gates": 162,
+     "depth": 91
+    }
+   },
+   "wall_s": [
+    0.7098034320000011,
+    0.7188715720000118,
+    0.724147586000015,
+    0.6968006299999843,
+    0.7127782969999998,
+    0.7221844499999861,
+    0.7002712620000011,
+    0.7408520179999982,
+    0.7181650399999739,
+    0.7194161799999961
+   ],
+   "compile_s": 7.340000252042955e-07,
+   "max_rss_kb": 435628,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8191201326,
+    "runs": [
+     8191201326
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 4788480066,
+    "runs": [
+     4788480066,
+     4787928284,
+     4789366561
+    ],
+    "spread_pct": 0.030036190611135775,
+    "noise": 1438277,
+    "processes": {
+     "python": 4788480066,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 3,
+    "pairs": [
+     [
+      4792121268,
+      4788480066
+     ]
+    ],
+    "delta": 3641202,
+    "delta_pct": 0.07604087204735166,
+    "noise": 100000,
+    "noise_ratio": 36.41202,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "qpe",
+   "backend": "lightning",
+   "wires": 12,
+   "rounds": 3,
+   "name": "qpe/lightning",
+   "gates": {
+    "top": {
+     "gates": 8,
+     "depth": 8
+    },
+    "device": {
+     "gates": 652,
+     "depth": 238
+    }
+   },
+   "wall_s": [
+    0.3901750449999781,
+    0.3775578990000099,
+    0.3761004929999672,
+    0.42093305100002,
+    0.3767608349999705,
+    0.3772267319999969,
+    0.37736088899998776,
+    0.4194482380000295,
+    0.37959191500004863,
+    0.37612659899997425
+   ],
+   "compile_s": 5.130000317876693e-07,
+   "max_rss_kb": 274744,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8235606139,
+    "runs": [
+     8235606139
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 3835349451,
+    "runs": [
+     3838300819,
+     3830561887,
+     3835349451
+    ],
+    "spread_pct": 0.20177905817636016,
+    "noise": 7738932,
+    "processes": {
+     "python": 3838300819,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      3844319859,
+      3838300819
+     ]
+    ],
+    "delta": 6019040,
+    "delta_pct": 0.15681522329373215,
+    "noise": 230000,
+    "noise_ratio": 26.16973913043478,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "qpe",
+   "backend": "qjit",
+   "wires": 12,
+   "rounds": 0,
+   "name": "qpe/qjit",
+   "gates": {
+    "top": {
+     "gates": 2,
+     "depth": 2
+    },
+    "device": {
+     "gates": 94,
+     "depth": 34
+    },
+    "qjit": {
+     "gates": 138,
+     "depth": 68
+    }
+   },
+   "wall_s": [
+    0.0034226779999926293,
+    0.0013819790000297871,
+    0.0012433899999564346,
+    0.001227676999974392,
+    0.0012228430000504886,
+    0.001219789000003857,
+    0.0011681910000334028,
+    0.0014818469999795525,
+    0.0013025790000256166,
+    0.0012428370000066025
+   ],
+   "compile_s": 1.1381590059999667,
+   "max_rss_kb": 366984,
+   "max_rss_children_kb": 360696,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 10879305587,
+    "runs": [
+     10879305587
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 6793859695,
+    "runs": [
+     6793859695,
+     6795944989,
+     6792414615
+    ],
+    "spread_pct": 0.05196418764135222,
+    "noise": 3530374,
+    "processes": {
+     "python": 4456832443,
+     "compiler": 2337027252,
+     "linker": 103279895,
+     "other": 0
+    }
+   },
+   "compile": {
+    "net": 6777079010,
+    "runs": [
+     6777079010,
+     6777747157,
+     6775211396
+    ],
+    "spread_pct": 0.03741672476089371,
+    "noise": 2535761,
+    "compiler_process": [
+     2337027252,
+     2337041469,
+     2337027154
+    ]
+   },
+   "canary": {
+    "extra_gates": 3,
+    "pairs": [
+     [
+      6810536992,
+      6793859695
+     ]
+    ],
+    "delta": 16677297,
+    "delta_pct": 0.24547602907186622,
+    "noise": 710000,
+    "noise_ratio": 23.489150704225352,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "variational",
+   "backend": "default",
+   "wires": 18,
+   "rounds": 4,
+   "name": "variational/default",
+   "gates": {
+    "top": {
+     "gates": 212,
+     "depth": 31
+    },
+    "device": {
+     "gates": 212,
+     "depth": 31
+    }
+   },
+   "wall_s": [
+    1.1845564199999785,
+    1.1802106249999724,
+    1.1766590789999896,
+    1.1773029999999949,
+    1.176998046000051,
+    1.1811925399999836,
+    1.175104140999963,
+    1.1785200109999892,
+    1.1771033040000134,
+    1.235486915000024
+   ],
+   "compile_s": 5.009999881622207e-07,
+   "max_rss_kb": 298840,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8191201326,
+    "runs": [
+     8191201326
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 7274268377,
+    "runs": [
+     7273806822,
+     7274424258,
+     7274268377
+    ],
+    "spread_pct": 0.008487946388563662,
+    "noise": 617436,
+    "processes": {
+     "python": 7273806822,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 3,
+    "pairs": [
+     [
+      7349665380,
+      7273806822
+     ]
+    ],
+    "delta": 75858558,
+    "delta_pct": 1.0429003664293355,
+    "noise": 100000,
+    "noise_ratio": 758.58558,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "variational",
+   "backend": "lightning",
+   "wires": 18,
+   "rounds": 4,
+   "name": "variational/lightning",
+   "gates": {
+    "top": {
+     "gates": 212,
+     "depth": 31
+    },
+    "device": {
+     "gates": 212,
+     "depth": 31
+    }
+   },
+   "wall_s": [
+    0.2312386570000058,
+    0.22559906200001478,
+    0.22543805599997313,
+    0.3268476700000065,
+    0.22563751399997045,
+    0.22548274899997978,
+    0.22509333499999684,
+    0.2249601270000312,
+    0.26613316300000633,
+    0.22499182999996492
+   ],
+   "compile_s": 1.0050000014416582e-06,
+   "max_rss_kb": 290044,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8235606139,
+    "runs": [
+     8235606139
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 2003029649,
+    "runs": [
+     2003181171,
+     2003029649,
+     2002736030
+    ],
+    "spread_pct": 0.02222338547121526,
+    "noise": 445141,
+    "processes": {
+     "python": 2003181171,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 3,
+    "pairs": [
+     [
+      2010297089,
+      2003181171
+     ]
+    ],
+    "delta": 7115918,
+    "delta_pct": 0.35523087492119804,
+    "noise": 230000,
+    "noise_ratio": 30.938773913043477,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "sampling",
+   "backend": "default",
+   "wires": 18,
+   "rounds": 20,
+   "name": "sampling/default",
+   "gates": {
+    "top": {
+     "gates": 721,
+     "depth": 721
+    },
+    "device": {
+     "gates": 721,
+     "depth": 721
+    }
+   },
+   "wall_s": [
+    0.5704296060000047,
+    0.56666050299998,
+    0.568161664999991,
+    0.5749765509999634,
+    0.5707000340000263,
+    0.5659623309999802,
+    0.612118248999991,
+    0.5700765750000301,
+    0.5657057700000223,
+    0.5689933379999843
+   ],
+   "compile_s": 5.199999577598646e-07,
+   "max_rss_kb": 289224,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8191201326,
+    "runs": [
+     8191201326
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 4262864624,
+    "runs": [
+     4263008427,
+     4262406844,
+     4262864624
+    ],
+    "spread_pct": 0.014112176976324267,
+    "noise": 601583,
+    "processes": {
+     "python": 4263008427,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      4325859721,
+      4263008427
+     ]
+    ],
+    "delta": 62851294,
+    "delta_pct": 1.474341303243218,
+    "noise": 100000,
+    "noise_ratio": 628.51294,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "sampling",
+   "backend": "lightning",
+   "wires": 18,
+   "rounds": 20,
+   "name": "sampling/lightning",
+   "gates": {
+    "top": {
+     "gates": 721,
+     "depth": 721
+    },
+    "device": {
+     "gates": 721,
+     "depth": 721
+    }
+   },
+   "wall_s": [
+    0.15248203199996624,
+    0.148635779000017,
+    0.14605521199996474,
+    0.146057404999965,
+    0.14884243100004824,
+    0.14707130599998663,
+    0.1930594280000264,
+    0.14720404600001302,
+    0.14647547099997382,
+    0.1471946990000106
+   ],
+   "compile_s": 5.160000000614673e-07,
+   "max_rss_kb": 289244,
+   "max_rss_children_kb": 0,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 8235606139,
+    "runs": [
+     8235606139
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 1462862642,
+    "runs": [
+     1462715275,
+     1462862642,
+     1463398572
+    ],
+    "spread_pct": 0.04670958026966964,
+    "noise": 683297,
+    "processes": {
+     "python": 1462715275,
+     "compiler": 0,
+     "linker": 0,
+     "other": 0
+    }
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      1477188917,
+      1462715275
+     ]
+    ],
+    "delta": 14473642,
+    "delta_pct": 0.9895050832773999,
+    "noise": 230000,
+    "noise_ratio": 62.92887826086957,
+    "detected": true
+   }
+  },
+  {
+   "circuit": "sampling",
+   "backend": "qjit",
+   "wires": 18,
+   "rounds": 20,
+   "name": "sampling/qjit",
+   "gates": {
+    "top": {
+     "gates": 721,
+     "depth": 721
+    },
+    "device": {
+     "gates": 721,
+     "depth": 721
+    },
+    "qjit": {
+     "gates": 729,
+     "depth": 721
+    }
+   },
+   "wall_s": [
+    0.07059448799998336,
+    0.06771403000004739,
+    0.06389556999999968,
+    0.06387222199998632,
+    0.06427276400000892,
+    0.06439373400002069,
+    0.0645293899999615,
+    0.06417942400003085,
+    0.0642672850000281,
+    0.06429390900001408
+   ],
+   "compile_s": 1.281593813000029,
+   "max_rss_kb": 380716,
+   "max_rss_children_kb": 357508,
+   "bare_qnode_specs": "ValueError: qp.specs no longer supports being applied to a bare QNode; it must be applied to a qjit'd QNode. Instead, apply qp.qjit ",
+   "imports": {
+    "net": 10879305587,
+    "runs": [
+     10879305587
+    ],
+    "spread_pct": null,
+    "noise": 0
+   },
+   "instructions": {
+    "net": 8604733373,
+    "runs": [
+     8601413616,
+     8604733373,
+     8609997556
+    ],
+    "spread_pct": 0.09975834959552327,
+    "noise": 8583940,
+    "processes": {
+     "python": 7024967166,
+     "compiler": 1576446450,
+     "linker": 101966515,
+     "other": 0
+    }
+   },
+   "compile": {
+    "net": 8015281761,
+    "runs": [
+     8015281761,
+     8014460036,
+     8022656957
+    ],
+    "spread_pct": 0.10226616161996703,
+    "noise": 8196921,
+    "compiler_process": [
+     1576446450,
+     1576448970,
+     1576434086
+    ]
+   },
+   "canary": {
+    "extra_gates": 7,
+    "pairs": [
+     [
+      8645143143,
+      8601413616
+     ]
+    ],
+    "delta": 43729527,
+    "delta_pct": 0.5083993044893936,
+    "noise": 710000,
+    "noise_ratio": 61.59088309859155,
+    "detected": true
+   }
+  }
+ ],
+ "memory": [
+  {
+   "backend": "default",
+   "wires": 25,
+   "max_rss_kb": {
+    "net": 1842044,
+    "runs": [
+     1842044,
+     1841856,
+     1842072
+    ],
+    "spread_pct": 0.0117261042624389,
+    "noise": 216
+   }
+  },
+  {
+   "backend": "lightning",
+   "wires": 25,
+   "max_rss_kb": {
+    "net": 795716,
+    "runs": [
+     795716,
+     795728,
+     795676
+    ],
+    "spread_pct": 0.006534994897677061,
+    "noise": 52
+   }
+  },
+  {
+   "backend": "qjit",
+   "wires": 25,
+   "max_rss_kb": {
+    "net": 1394976,
+    "runs": [
+     1394976,
+     1394932,
+     1395012
+    ],
+    "spread_pct": 0.005734865689445553,
+    "noise": 80
+   }
+  }
+ ],
+ "busy_check": null,
+ "availability": {
+  "packages": {
+   "pennylane": {
+    "builds": 637,
+    "first": {
+     "version": "0.38.0.dev4",
+     "date": "2024-07-29"
+    },
+    "last": {
+     "version": "0.46.0.dev167",
+     "date": "2026-12-01"
+    }
+   },
+   "pennylane-lightning": {
+    "builds": 80,
+    "first": {
+     "version": "0.45.0.dev9",
+     "date": "2026-01-16"
+    },
+    "last": {
+     "version": "0.46.0.dev50",
+     "date": "2026-12-02"
+    }
+   },
+   "pennylane-catalyst": {
+    "builds": 48,
+    "first": {
+     "version": "0.16.0.dev108",
+     "date": "2026-10-01"
+    },
+    "last": {
+     "version": "0.16.0.dev157",
+     "date": "2026-12-02"
+    }
+   }
+  },
+  "newest_catalyst_pins": {
+   "pennylane": "0.46.0.dev161",
+   "pennylane-lightning": "0.46.0.dev41",
+   "pennylane-lightning-kokkos": "0.46.0.dev41"
+  }
+ },
+ "valid": true,
+ "problems": []
+}
