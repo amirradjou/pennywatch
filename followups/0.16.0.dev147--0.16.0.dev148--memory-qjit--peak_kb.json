@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev147..catalyst-0.16.0.dev148/memory/qjit/peak_kb",
+ "name": "0.16.0.dev147--0.16.0.dev148--memory-qjit--peak_kb",
+ "before": "0.16.0.dev147",
+ "after": "0.16.0.dev148",
+ "cell": "memory/qjit",
+ "metric": "peak_kb",
+ "first": {
+  "before": 1395948,
+  "after": 1407084,
+  "change_pct": 0.7977374515383094
+ },
+ "second": {
+  "before": 1395840,
+  "after": 1407216,
+  "change_pct": 0.8149931224209079,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": null,
+ "problems": [],
+ "run": "46828390618",
+ "recorded_at": "2026-12-02T07:08:04+00:00"
+}

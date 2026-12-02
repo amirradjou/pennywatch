@@ -1,0 +1,305 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev86..catalyst-0.16.0.dev87/qpe/lightning/instructions",
+ "name": "0.16.0.dev86--0.16.0.dev87--qpe-lightning--instructions",
+ "before": "0.16.0.dev86",
+ "after": "0.16.0.dev87",
+ "cell": "qpe/lightning",
+ "metric": "instructions",
+ "first": {
+  "before": 3000946966,
+  "after": 3272168472,
+  "change_pct": 9.037864016687857
+ },
+ "second": {
+  "before": 2998643738,
+  "after": 3272444845,
+  "change_pct": 9.130831499930586,
+  "host": "AMD EPYC 9V45 96-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "qpe/lightning",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev86",
+   "runs": [
+    2996213865,
+    2996527938,
+    2998783193
+   ],
+   "net": 2996527938
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev87",
+   "runs": [
+    3272444839,
+    3268163360,
+    3276072760
+   ],
+   "net": 3272444839
+  },
+  "packages": [
+   "pennylane 0.46.0.dev86 ? 0.46.0.dev88",
+   "pennylane-catalyst 0.16.0.dev86 ? 0.16.0.dev87"
+  ],
+  "python_functions": [
+   [
+    "/usr/local/lib/python3.12/inspect.py:kind",
+    72343,
+    43345
+   ],
+   [
+    "~:<built-in method builtins.isinstance>",
+    166312,
+    189999
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    147190,
+    167528
+   ],
+   [
+    "pennylane/core/operator/operator2.py:<lambda>",
+    0,
+    17588
+   ],
+   [
+    "<frozen abc>:__instancecheck__",
+    26236,
+    42734
+   ],
+   [
+    "~:<built-in method _abc._abc_instancecheck>",
+    26236,
+    42734
+   ],
+   [
+    "~:<built-in method __new__ of type object at 0x>",
+    94021,
+    105155
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:parameters",
+    23685,
+    14709
+   ],
+   [
+    "pennylane/core/operator/operator2.py:<genexpr>",
+    24593,
+    33188
+   ],
+   [
+    "/usr/local/lib/python3.12/collections/__init__.py:_make",
+    79716,
+    88146
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:tokeneater",
+    79716,
+    88146
+   ],
+   [
+    "/usr/local/lib/python3.12/tokenize.py:_generate_tokens_from_c_tokenizer",
+    80230,
+    88660
+   ],
+   [
+    "~:<method 'items' of 'mappingproxy' objects>",
+    14737,
+    6883
+   ],
+   [
+    "autoray/autoray.py:infer_backend",
+    13252,
+    20636
+   ],
+   [
+    "pennylane/core/operator/meta.py:<genexpr>",
+    7305,
+    0
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    1521900583,
+    1659159395
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    706192594,
+    767172057
+   ],
+   [
+    "__tls_get_addr",
+    200448105,
+    219621776
+   ],
+   [
+    "_PyType_Lookup",
+    76584190,
+    85713361
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    42158718,
+    46593313
+   ],
+   [
+    "_PyObject_GenericSetAttrWithDict",
+    9866120,
+    13626072
+   ],
+   [
+    "PyObject_GC_Del",
+    33391075,
+    36509205
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    19604383,
+    22714930
+   ],
+   [
+    "_PyObject_GC_New",
+    34343908,
+    37378006
+   ],
+   [
+    "_int_malloc",
+    10247798,
+    12929626
+   ],
+   [
+    "PyObject_GetAttr",
+    20028549,
+    22604321
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    16118420,
+    18350516
+   ],
+   [
+    "PyObject_Vectorcall",
+    12733838,
+    14592682
+   ],
+   [
+    "PySequence_Tuple",
+    15016230,
+    16682302
+   ],
+   [
+    "__memset_avx2_unaligned_erms",
+    22306254,
+    23814855
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 87955,
+     "subject": "'Operator2' supports partially abstract instantiation (#9788)",
+     "pull_request": 9788,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9788"
+    },
+    {
+     "score": 41118,
+     "subject": "Port CompositeOp to Operator2 (#10027)",
+     "pull_request": 10027,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10027"
+    },
+    {
+     "score": 3320,
+     "subject": "Keep static/compilable args concrete through the adjoint decomposition rule (#10069)",
+     "pull_request": 10069,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10069"
+    },
+    {
+     "score": 1832,
+     "subject": "Raise an error when converting an abstract array to concrete array (#10083)",
+     "pull_request": 10083,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10083"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate OutSquare and SignedOutSquare to Operator2 (#10052)",
+     "pull_request": 10052,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10052"
+    },
+    {
+     "score": 0,
+     "subject": "Add efficient decomposition rule for controlled IsingZZ (#10059)",
+     "pull_request": 10059,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10059"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate Incrementer to Operator2 (#10062)",
+     "pull_request": 10062,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10062"
+    },
+    {
+     "score": 0,
+     "subject": "Fix capture of OutMultiplier decomp with qft (#10085)",
+     "pull_request": 10085,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10085"
+    },
+    {
+     "score": 0,
+     "subject": "Update documentation (#10091)",
+     "pull_request": 10091,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10091"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Categorize 'DecompRuleWarnings' (#3165)",
+     "pull_request": 3165,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3165"
+    },
+    {
+     "score": 0,
+     "subject": "Bump PL to 0.46.0-dev88 (#3164)",
+     "pull_request": 3164,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3164"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 9,
+   "pennylane-catalyst": 2
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "f439040701fc960c763dbedbba65acf360efe4dc",
+     "before": 3109156455,
+     "after": 3272390002,
+     "pull_request": 9788,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9788",
+     "subject": "'Operator2' supports partially abstract instantiation (#9788)"
+    },
+    {
+     "commit": "79637eda8e8e470d4705ae16becdc99300f26428",
+     "before": 2999956737,
+     "after": 3106170818,
+     "pull_request": 10069,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10069",
+     "subject": "Keep static/compilable args concrete through the adjoint decomposition rule (#10069)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 6,
+   "stopped": false,
+   "pennylane_alone": 3272389995,
+   "pennylane_share": 0.9998012300087409
+  }
+ },
+ "problems": [],
+ "run": "46828390618",
+ "recorded_at": "2026-12-02T07:08:04+00:00"
+}
