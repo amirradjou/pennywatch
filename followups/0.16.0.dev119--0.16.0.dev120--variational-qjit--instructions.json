@@ -1,0 +1,309 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev119..catalyst-0.16.0.dev120/variational/qjit/instructions",
+ "name": "0.16.0.dev119--0.16.0.dev120--variational-qjit--instructions",
+ "before": "0.16.0.dev119",
+ "after": "0.16.0.dev120",
+ "cell": "variational/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 7355190940,
+  "after": 7194387934,
+  "change_pct": -2.186251958810467
+ },
+ "second": {
+  "before": 7348704723,
+  "after": 7193171291,
+  "change_pct": -2.116474097989146,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev119",
+   "runs": [
+    7349807738,
+    7348753286,
+    7348560607
+   ],
+   "net": 7348753286
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev120",
+   "runs": [
+    7193504298,
+    7192369404,
+    7194133665
+   ],
+   "net": 7193504298
+  },
+  "packages": [
+   "cachetools 7.2.1 ? 7.2.2",
+   "pennylane 0.46.0.dev125 ? 0.46.0.dev127",
+   "pennylane-catalyst 0.16.0.dev119 ? 0.16.0.dev120"
+  ],
+  "python_functions": [
+   [
+    "~:<built-in method builtins.isinstance>",
+    125776,
+    123842
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    31672,
+    29915
+   ],
+   [
+    "~:<method 'get' of 'mappingproxy' objects>",
+    1716,
+    0
+   ],
+   [
+    "~:<built-in method builtins.hasattr>",
+    3448,
+    2516
+   ],
+   [
+    "~:<built-in method builtins.issubclass>",
+    2599,
+    2028
+   ],
+   [
+    "~:<method 'append' of 'list' objects>",
+    25058,
+    24551
+   ],
+   [
+    "/usr/local/lib/python3.12/enum.py:__setattr__",
+    495,
+    0
+   ],
+   [
+    "~:<built-in method builtins.getattr>",
+    8307,
+    7814
+   ],
+   [
+    "/usr/local/lib/python3.12/enum.py:__init__",
+    487,
+    0
+   ],
+   [
+    "/usr/local/lib/python3.12/enum.py:__setitem__",
+    366,
+    0
+   ],
+   [
+    "/usr/local/lib/python3.12/enum.py:_is_internal_class",
+    366,
+    0
+   ],
+   [
+    "/usr/local/lib/python3.12/enum.py:_is_private",
+    366,
+    0
+   ],
+   [
+    "/usr/local/lib/python3.12/enum.py:_is_sunder",
+    366,
+    0
+   ],
+   [
+    "~:<method 'setter' of 'property' objects>",
+    342,
+    0
+   ],
+   [
+    "/usr/local/lib/python3.12/enum.py:_is_dunder",
+    341,
+    0
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    674146312,
+    615994351
+   ],
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    207519890,
+    153454156
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    325659139,
+    318405222
+   ],
+   [
+    "__tls_get_addr",
+    95614304,
+    90588448
+   ],
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    68504486,
+    63696239
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    74377584,
+    70129768
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    16797796,
+    13560180
+   ],
+   [
+    "_int_malloc",
+    128653630,
+    126717556
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    37507630,
+    35829519
+   ],
+   [
+    "_PyType_Lookup",
+    28385969,
+    26720728
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    6124468,
+    4708013
+   ],
+   [
+    "_PyCode_New",
+    1127139,
+    237984
+   ],
+   [
+    "bool llvm::DenseMapBase<llvm::DenseMap<mlir::Value, llvm::SetVector<mlir::Value, llvm::SmallVector<mlir::Value, 0u>, llvm::DenseSet<mlir::Value, llvm::DenseMapInfo<mlir::Value, void> >, 0u>, llvm::Den",
+    5261924,
+    4480587
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    23125566,
+    22360855
+   ],
+   [
+    "_PyObject_GC_New",
+    17171176,
+    16549798
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 13,
+     "subject": "perf: improve 'pop_op_eqns' performance and update 'remove_from_program' signature (#10298)",
+     "pull_request": 10298,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10298"
+    },
+    {
+     "score": 1,
+     "subject": "Dispatch catalyst decomposition (#10304)",
+     "pull_request": 10304,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10304"
+    },
+    {
+     "score": 0,
+     "subject": "fix: define 'QROM.arg_specs[\"bitstrings\"]' as 'Bool' rather than 'Int'  (#10189)",
+     "pull_request": 10189,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10189"
+    },
+    {
+     "score": 0,
+     "subject": "Remove 'labs.templates.half_signed_out_multiplier' (#10314)",
+     "pull_request": 10314,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10314"
+    },
+    {
+     "score": 0,
+     "subject": "Add a gridsynth-based decomposition of 'PhaseGradientStatePrep' (#10264)",
+     "pull_request": 10264,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10264"
+    },
+    {
+     "score": 0,
+     "subject": "adding GQSP shift (#10305)",
+     "pull_request": 10305,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10305"
+    },
+    {
+     "score": 0,
+     "subject": "Wrap every test in 'local_decomps' (#10333)",
+     "pull_request": 10333,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10333"
+    },
+    {
+     "score": 0,
+     "subject": "[Labs] TCDQ qudit sparse gates (#10317)",
+     "pull_request": 10317,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10317"
+    },
+    {
+     "score": 0,
+     "subject": "Suppor arbitrary CABI runtime-call (#10182)",
+     "pull_request": 10182,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10182"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Fix 'fixed_decomps' bug with parantheses-containing in graph decomposer (#3336)",
+     "pull_request": 3336,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3336"
+    },
+    {
+     "score": 0,
+     "subject": "More passes preserve compiler hints (#3291)",
+     "pull_request": 3291,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3291"
+    },
+    {
+     "score": 0,
+     "subject": "Fix macOS 27 build bug (#3335)",
+     "pull_request": 3335,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3335"
+    },
+    {
+     "score": 0,
+     "subject": "Update to PL's 0.46.0-dev126 (#3343)",
+     "pull_request": 3343,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3343"
+    },
+    {
+     "score": 0,
+     "subject": "Support runtime call for arbitrary CABI (#3253)",
+     "pull_request": 3253,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3253"
+    },
+    {
+     "score": 0,
+     "subject": "A controller can be dispatched independently without coprocessor (#3255)",
+     "pull_request": 3255,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3255"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 9,
+   "pennylane-catalyst": 6
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives -1% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 7350546346
+  }
+ },
+ "problems": [],
+ "run": "47085110969",
+ "recorded_at": "2026-12-03T11:01:39+00:00"
+}
