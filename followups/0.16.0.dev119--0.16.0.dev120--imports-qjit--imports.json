@@ -1,0 +1,309 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev119..catalyst-0.16.0.dev120/imports/qjit/imports",
+ "name": "0.16.0.dev119--0.16.0.dev120--imports-qjit--imports",
+ "before": "0.16.0.dev119",
+ "after": "0.16.0.dev120",
+ "cell": "imports/qjit",
+ "metric": "imports",
+ "first": {
+  "before": 10547103681,
+  "after": 10634043167,
+  "change_pct": 0.8242972538197049
+ },
+ "second": {
+  "before": 10546535031,
+  "after": 10635973805,
+  "change_pct": 0.8480394151928361,
+  "host": "AMD EPYC 9V45 96-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "qft/qjit",
+  "metric": "imports",
+  "before": {
+   "stack": "catalyst-0.16.0.dev119",
+   "runs": [
+    10546496477,
+    10545294208,
+    10546447777
+   ],
+   "net": 10546447777
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev120",
+   "runs": [
+    10633788841,
+    10637595526,
+    10634676653
+   ],
+   "net": 10634676653
+  },
+  "packages": [
+   "cachetools 7.2.1 ? 7.2.2",
+   "pennylane 0.46.0.dev125 ? 0.46.0.dev127",
+   "pennylane-catalyst 0.16.0.dev119 ? 0.16.0.dev120"
+  ],
+  "python_functions": [
+   [
+    "pennylane/backline/runtime/signature.py",
+    84862,
+    1042
+   ],
+   [
+    "pennylane/data/data_manager/progress/_default.py",
+    1439,
+    84222
+   ],
+   [
+    "pennylane/templates/subroutines/arithmetic/signed_out_multiplier.py",
+    856,
+    54484
+   ],
+   [
+    "pennylane/templates/subroutines/arithmetic/out_square.py",
+    53971,
+    1039
+   ],
+   [
+    "pennylane/capture/flatfn.py",
+    244846,
+    230479
+   ],
+   [
+    "pennylane/transforms/split_non_commuting.py",
+    284054,
+    274962
+   ],
+   [
+    "pennylane/backline/placement.py",
+    4301,
+    2328
+   ],
+   [
+    "pennylane/data/data_manager.py",
+    23438,
+    25311
+   ],
+   [
+    "pennylane/templates/subroutines/multix.py",
+    2588,
+    918
+   ],
+   [
+    "pennylane/capture/autograph/transformer.py",
+    29328,
+    27819
+   ],
+   [
+    "pennylane/templates/subroutines/arithmetic/semi_adder.py",
+    1141,
+    2471
+   ],
+   [
+    "pennylane/noise/noise_model.py",
+    1153,
+    186
+   ],
+   [
+    "pennylane/ops/functions/equal.py",
+    584,
+    1551
+   ],
+   [
+    "pennylane/data/base/dataset.py",
+    1718,
+    761
+   ],
+   [
+    "pennylane/data/attributes/array.py",
+    237,
+    1063
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    6570139447,
+    6630336379
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    1489722414,
+    1497634957
+   ],
+   [
+    "__tls_get_addr",
+    463126371,
+    468397164
+   ],
+   [
+    "_PyType_Lookup",
+    106945672,
+    108672885
+   ],
+   [
+    "_PyCode_New",
+    26658963,
+    27564009
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    65306782,
+    66115513
+   ],
+   [
+    "_PyObject_GC_New",
+    58029464,
+    58702520
+   ],
+   [
+    "PyFunction_NewWithQualName",
+    18540005,
+    18973651
+   ],
+   [
+    "PyObject_GC_Del",
+    50450910,
+    50863811
+   ],
+   [
+    "PyObject_GetAttr",
+    25854549,
+    26251002
+   ],
+   [
+    "PyUnicode_New",
+    82483932,
+    82865572
+   ],
+   [
+    "PyDict_GetItemWithError",
+    19638561,
+    19978758
+   ],
+   [
+    "_PyCode_Validate",
+    8179990,
+    8504262
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    27511492,
+    27831794
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    28042160,
+    28354096
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 107339,
+     "subject": "Dispatch catalyst decomposition (#10304)",
+     "pull_request": 10304,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10304"
+    },
+    {
+     "score": 86008,
+     "subject": "Suppor arbitrary CABI runtime-call (#10182)",
+     "pull_request": 10182,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10182"
+    },
+    {
+     "score": 179,
+     "subject": "perf: improve 'pop_op_eqns' performance and update 'remove_from_program' signature (#10298)",
+     "pull_request": 10298,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10298"
+    },
+    {
+     "score": 178,
+     "subject": "adding GQSP shift (#10305)",
+     "pull_request": 10305,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10305"
+    },
+    {
+     "score": 79,
+     "subject": "Add a gridsynth-based decomposition of 'PhaseGradientStatePrep' (#10264)",
+     "pull_request": 10264,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10264"
+    },
+    {
+     "score": 21,
+     "subject": "fix: define 'QROM.arg_specs[\"bitstrings\"]' as 'Bool' rather than 'Int'  (#10189)",
+     "pull_request": 10189,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10189"
+    },
+    {
+     "score": 0,
+     "subject": "Remove 'labs.templates.half_signed_out_multiplier' (#10314)",
+     "pull_request": 10314,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10314"
+    },
+    {
+     "score": 0,
+     "subject": "Wrap every test in 'local_decomps' (#10333)",
+     "pull_request": 10333,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10333"
+    },
+    {
+     "score": 0,
+     "subject": "[Labs] TCDQ qudit sparse gates (#10317)",
+     "pull_request": 10317,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10317"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Fix 'fixed_decomps' bug with parantheses-containing in graph decomposer (#3336)",
+     "pull_request": 3336,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3336"
+    },
+    {
+     "score": 0,
+     "subject": "More passes preserve compiler hints (#3291)",
+     "pull_request": 3291,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3291"
+    },
+    {
+     "score": 0,
+     "subject": "Fix macOS 27 build bug (#3335)",
+     "pull_request": 3335,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3335"
+    },
+    {
+     "score": 0,
+     "subject": "Update to PL's 0.46.0-dev126 (#3343)",
+     "pull_request": 3343,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3343"
+    },
+    {
+     "score": 0,
+     "subject": "Support runtime call for arbitrary CABI (#3253)",
+     "pull_request": 3253,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3253"
+    },
+    {
+     "score": 0,
+     "subject": "A controller can be dispatched independently without coprocessor (#3255)",
+     "pull_request": 3255,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3255"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 9,
+   "pennylane-catalyst": 6
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives 13% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 10558229630
+  }
+ },
+ "problems": [],
+ "run": "47383199793",
+ "recorded_at": "2026-12-04T17:32:58+00:00"
+}
