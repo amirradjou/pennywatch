@@ -1,0 +1,287 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev118..catalyst-0.16.0.dev119/variational/qjit/instructions",
+ "name": "0.16.0.dev118--0.16.0.dev119--variational-qjit--instructions",
+ "before": "0.16.0.dev118",
+ "after": "0.16.0.dev119",
+ "cell": "variational/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 7286714783,
+  "after": 7355190940,
+  "change_pct": 0.939739773536296
+ },
+ "second": {
+  "before": 7280666752,
+  "after": 7354285679,
+  "change_pct": 1.0111563886614763,
+  "host": "AMD EPYC 7763 64-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev118",
+   "runs": [
+    7280283259,
+    7280527399,
+    7280299286
+   ],
+   "net": 7280299286
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev119",
+   "runs": [
+    7354928501,
+    7353598658,
+    7353703006
+   ],
+   "net": 7353703006
+  },
+  "packages": [
+   "pennylane 0.46.0.dev120 ? 0.46.0.dev125",
+   "pennylane-catalyst 0.16.0.dev118 ? 0.16.0.dev119"
+  ],
+  "python_functions": [
+   [
+    "~:<method 'append' of 'list' objects>",
+    25752,
+    25686
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:__len__",
+    967,
+    934
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:_key_from_fd",
+    967,
+    934
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:get_map",
+    967,
+    934
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:select",
+    966,
+    933
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_check_timeout",
+    966,
+    933
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_remaining_time",
+    968,
+    935
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    32019,
+    31986
+   ],
+   [
+    "~:<built-in method posix.read>",
+    969,
+    936
+   ],
+   [
+    "~:<method 'poll' of 'select.poll' objects>",
+    966,
+    933
+   ],
+   [
+    "<frozen abc>:__subclasscheck__",
+    397,
+    400
+   ],
+   [
+    "~:<built-in method _abc._abc_subclasscheck>",
+    397,
+    400
+   ]
+  ],
+  "c_functions": [
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    138475012,
+    207519890
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    14881253,
+    16797796
+   ],
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    66775314,
+    68504486
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    36025130,
+    37507630
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    73136383,
+    74377584
+   ],
+   [
+    "???",
+    675038260,
+    676056755
+   ],
+   [
+    "bool llvm::DenseMapBase<llvm::DenseMap<mlir::Value, llvm::SetVector<mlir::Value, llvm::SmallVector<mlir::Value, 0u>, llvm::DenseSet<mlir::Value, llvm::DenseMapInfo<mlir::Value, void> >, 0u>, llvm::Den",
+    6024679,
+    5261924
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    5434291,
+    6093516
+   ],
+   [
+    "mlir::bufferization::OneShotAnalysisState::findDefinitionsCached(mlir::OpOperand*)",
+    5757403,
+    5198958
+   ],
+   [
+    "mlir::ConversionTarget::getOpInfo(mlir::OperationName) const",
+    32286991,
+    31918833
+   ],
+   [
+    "ActivityAnalyzer::isValueInactiveFromUsers(TypeResults const&, llvm::Value*, ActivityAnalyzer::UseActivity, llvm::Instruction**)",
+    51067180,
+    51408717
+   ],
+   [
+    "_int_malloc",
+    129065897,
+    128742505
+   ],
+   [
+    "mlir::detail::StorageUniquerImpl::getOrCreate(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage* (ml",
+    2167133,
+    1857068
+   ],
+   [
+    "malloc_consolidate",
+    16151416,
+    15899117
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetImpl<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::DenseMap<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::detail::DenseS",
+    1685493,
+    1930432
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 0,
+     "subject": "add hinting to cond branches (#10251)",
+     "pull_request": 10251,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10251"
+    },
+    {
+     "score": 0,
+     "subject": "Fix kwarg capture bug (#10301)",
+     "pull_request": 10301,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10301"
+    },
+    {
+     "score": 0,
+     "subject": "Create a 'pennylane.testing' module for test utilities (#10293)",
+     "pull_request": 10293,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10293"
+    },
+    {
+     "score": 0,
+     "subject": "Inline hints (#10297)",
+     "pull_request": 10297,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10297"
+    },
+    {
+     "score": 0,
+     "subject": "Use 'qp.hint' in a few decompositions (#10241)",
+     "pull_request": 10241,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10241"
+    },
+    {
+     "score": 0,
+     "subject": "Remove 'labs.templates.SumOfSlatersPrep2' (#10289)",
+     "pull_request": 10289,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10289"
+    },
+    {
+     "score": 0,
+     "subject": "Update cond branch-probability specs tests for fractional resource counts (#10313)",
+     "pull_request": 10313,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10313"
+    },
+    {
+     "score": 0,
+     "subject": "Handle 'dtype' of 'state_vector' properly in 'MultiplexerStatePreparation' (#10288)",
+     "pull_request": 10288,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10288"
+    },
+    {
+     "score": 0,
+     "subject": "Update stable dependency files (#10309)",
+     "pull_request": 10309,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10309"
+    },
+    {
+     "score": 0,
+     "subject": "Update test durations (#10307)",
+     "pull_request": 10307,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10307"
+    },
+    {
+     "score": 0,
+     "subject": "Split 'qp.PPR' into three different ops, by 'abs(angle_denominator)' (#10287)",
+     "pull_request": 10287,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10287"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Move from 'qp.PPR' to 'qp.PPR_2/4/8' (#3319)",
+     "pull_request": 3319,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3319"
+    },
+    {
+     "score": 0,
+     "subject": "Support operators with a nested-operator (hybrid) arg in graph-decomposition (#3322)",
+     "pull_request": 3322,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3322"
+    },
+    {
+     "score": 0,
+     "subject": "Add explicit setup for ROCm SDK path and injection into compiled lib (#3321)",
+     "pull_request": 3321,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3321"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 11,
+   "pennylane-catalyst": 3
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives 1% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 7280783242
+  }
+ },
+ "problems": [],
+ "run": "47546925674",
+ "recorded_at": "2026-12-05T17:48:56+00:00"
+}
