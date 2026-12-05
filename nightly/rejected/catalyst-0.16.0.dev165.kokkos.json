@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "part": "kokkos",
+ "started_at": "2026-12-05T17:16:46+00:00",
+ "finished_at": "2026-12-05T17:16:46+00:00",
+ "stack": {
+  "id": "catalyst-0.16.0.dev165",
+  "pennylane-catalyst": "0.16.0.dev165"
+ },
+ "cells": [],
+ "valid": false,
+ "problems": [
+  "Catalyst 0.16.0.dev165 doesn't pin 'pennylane'"
+ ]
+}
