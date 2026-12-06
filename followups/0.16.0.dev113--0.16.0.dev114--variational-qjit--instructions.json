@@ -1,0 +1,253 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev113..catalyst-0.16.0.dev114/variational/qjit/instructions",
+ "name": "0.16.0.dev113--0.16.0.dev114--variational-qjit--instructions",
+ "before": "0.16.0.dev113",
+ "after": "0.16.0.dev114",
+ "cell": "variational/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 7314846562,
+  "after": 7266157213,
+  "change_pct": -0.6656236544035932
+ },
+ "second": {
+  "before": 7310779669,
+  "after": 7261295430,
+  "change_pct": -0.6768667808418396,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev113",
+   "runs": [
+    7310877094,
+    7310956602,
+    7311107446
+   ],
+   "net": 7310956602
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev114",
+   "runs": [
+    7261997784,
+    7260682450,
+    7261285654
+   ],
+   "net": 7261285654
+  },
+  "packages": [
+   "pennylane-catalyst 0.16.0.dev113 ? 0.16.0.dev114"
+  ],
+  "python_functions": [
+   [
+    "<frozen abc>:__instancecheck__",
+    6123,
+    6547
+   ],
+   [
+    "~:<built-in method _abc._abc_instancecheck>",
+    6123,
+    6547
+   ],
+   [
+    "~:<built-in method builtins.isinstance>",
+    125565,
+    125776
+   ],
+   [
+    "~:<method 'append' of 'list' objects>",
+    24881,
+    25066
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:__len__",
+    532,
+    624
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:_key_from_fd",
+    532,
+    624
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:get_map",
+    532,
+    624
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:select",
+    531,
+    623
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_check_timeout",
+    531,
+    623
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_remaining_time",
+    533,
+    625
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    31585,
+    31677
+   ],
+   [
+    "~:<built-in method posix.read>",
+    534,
+    626
+   ],
+   [
+    "~:<method 'poll' of 'select.poll' objects>",
+    531,
+    623
+   ],
+   [
+    "<frozen abc>:__subclasscheck__",
+    389,
+    395
+   ],
+   [
+    "pennylane/core/operator/base.py:__subclasshook__",
+    49,
+    55
+   ]
+  ],
+  "c_functions": [
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    79546141,
+    57057113
+   ],
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    155012298,
+    140744504
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    20037472,
+    10900016
+   ],
+   [
+    "ActivityAnalyzer::isValueInactiveFromUsers(TypeResults const&, llvm::Value*, ActivityAnalyzer::UseActivity, llvm::Instruction**)",
+    53280588,
+    50335370
+   ],
+   [
+    "bool llvm::DenseMapBase<llvm::DenseMap<mlir::Value, llvm::SetVector<mlir::Value, llvm::SmallVector<mlir::Value, 0u>, llvm::DenseSet<mlir::Value, llvm::DenseMapInfo<mlir::Value, void> >, 0u>, llvm::Den",
+    6004064,
+    4424594
+   ],
+   [
+    "mlir::bufferization::OneShotAnalysisState::findDefinitionsCached(mlir::OpOperand*)",
+    5746866,
+    4621473
+   ],
+   [
+    "???",
+    673765538,
+    674718572
+   ],
+   [
+    "std::_Rb_tree<std::tuple<llvm::User*, llvm::Value*, ActivityAnalyzer::UseActivity>, std::tuple<llvm::User*, llvm::Value*, ActivityAnalyzer::UseActivity>, std::_Identity<std::tuple<llvm::User*, llvm::V",
+    13795743,
+    12843657
+   ],
+   [
+    "mlir::PatternApplicator::matchAndRewrite(mlir::Operation*, mlir::PatternRewriter&, llvm::function_ref<bool (mlir::Pattern const&)>, llvm::function_ref<void (mlir::Pattern const&)>, llvm::function_ref<",
+    22129867,
+    21288390
+   ],
+   [
+    "__memcmp_avx2_movbe",
+    18166608,
+    19002052
+   ],
+   [
+    "std::_Rb_tree_insert_and_rebalance(bool, std::_Rb_tree_node_base*, std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)",
+    27939606,
+    27185773
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    324879635,
+    325572132
+   ],
+   [
+    "_int_malloc",
+    128816213,
+    129497500
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    5103336,
+    5761588
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    36266272,
+    35682656
+   ]
+  ],
+  "candidates": {
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Support magic-T allocation via qp.allocate (MLIR + capture path) (#3029)",
+     "pull_request": 3029,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3029"
+    },
+    {
+     "score": 0,
+     "subject": "Only set 'has_branches=True' for 'cond'/'switch' without resource hint (#3195)",
+     "pull_request": 3195,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3195"
+    },
+    {
+     "score": 0,
+     "subject": "Fix '_adjoint_folds_to_base' to take static data into account (#3307)",
+     "pull_request": 3307,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3307"
+    },
+    {
+     "score": 0,
+     "subject": "Add pbc conversion from ref to val (#3305)",
+     "pull_request": 3305,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3305"
+    },
+    {
+     "score": 0,
+     "subject": "Downgrade blacksmith runners (#3311)",
+     "pull_request": 3311,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3311"
+    },
+    {
+     "score": 0,
+     "subject": "Add an ONNX coprocessor function and per-message GPU coprocessors (#3282)",
+     "pull_request": 3282,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3282"
+    },
+    {
+     "score": 0,
+     "subject": "Device runtime artifacts (#3303)",
+     "pull_request": 3303,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3303"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane-catalyst": 7
+  },
+  "bisect": null
+ },
+ "problems": [],
+ "run": "47677849682",
+ "recorded_at": "2026-12-06T17:41:16+00:00"
+}
