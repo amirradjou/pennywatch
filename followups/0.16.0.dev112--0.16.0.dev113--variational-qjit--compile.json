@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev112..catalyst-0.16.0.dev113/variational/qjit/compile",
+ "name": "0.16.0.dev112--0.16.0.dev113--variational-qjit--compile",
+ "before": "0.16.0.dev112",
+ "after": "0.16.0.dev113",
+ "cell": "variational/qjit",
+ "metric": "compile",
+ "first": {
+  "before": 5749476774,
+  "after": 5783430113,
+  "change_pct": 0.5905465894486628
+ },
+ "second": {
+  "before": 5755719949,
+  "after": 5790889400,
+  "change_pct": 0.6110347847294125,
+  "host": "AMD EPYC 9V45 96-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/qjit",
+  "metric": "compile",
+  "before": {
+   "stack": "catalyst-0.16.0.dev112",
+   "runs": [
+    5755419821,
+    5754843963,
+    5759302837
+   ],
+   "net": 5755419821
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev113",
+   "runs": [
+    5788836909,
+    5788365613,
+    5793702535
+   ],
+   "net": 5788836909
+  },
+  "packages": [
+   "pennylane 0.46.0.dev115 ? 0.46.0.dev117",
+   "pennylane-catalyst 0.16.0.dev112 ? 0.16.0.dev113"
+  ],
+  "python_functions": [
+   [
+    "~:<method 'append' of 'list' objects>",
+    26265,
+    26447
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:__len__",
+    1224,
+    1315
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:_key_from_fd",
+    1224,
+    1315
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:get_map",
+    1224,
+    1315
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:select",
+    1223,
+    1314
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_check_timeout",
+    1223,
+    1314
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_remaining_time",
+    1225,
+    1316
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    32277,
+    32368
+   ],
+   [
+    "~:<built-in method posix.read>",
+    1226,
+    1317
+   ],
+   [
+    "~:<method 'poll' of 'select.poll' objects>",
+    1223,
+    1314
+   ]
+  ],
+  "c_functions": [
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    62024634,
+    79546141
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    14207532,
+    20037472
+   ],
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    152085012,
+    155012298
+   ],
+   [
+    "ActivityAnalyzer::isValueInactiveFromUsers(TypeResults const&, llvm::Value*, ActivityAnalyzer::UseActivity, llvm::Instruction**)",
+    51482004,
+    53280588
+   ],
+   [
+    "bool llvm::DenseMapBase<llvm::DenseMap<mlir::Value, llvm::SetVector<mlir::Value, llvm::SmallVector<mlir::Value, 0u>, llvm::DenseSet<mlir::Value, llvm::DenseMapInfo<mlir::Value, void> >, 0u>, llvm::Den",
+    4404378,
+    6004064
+   ],
+   [
+    "mlir::bufferization::OneShotAnalysisState::findDefinitionsCached(mlir::OpOperand*)",
+    4610958,
+    5746866
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    72784322,
+    73742169
+   ],
+   [
+    "_int_malloc",
+    127164775,
+    128086346
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    5661428,
+    5080052
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    35704081,
+    36266272
+   ],
+   [
+    "AddNodeIDNode(llvm::FoldingSetNodeID&, llvm::SDNode const*)",
+    3697904,
+    3252931
+   ],
+   [
+    "mlir::PatternApplicator::matchAndRewrite(mlir::Operation*, mlir::PatternRewriter&, llvm::function_ref<bool (mlir::Pattern const&)>, llvm::function_ref<void (mlir::Pattern const&)>, llvm::function_ref<",
+    21728401,
+    22129867
+   ],
+   [
+    "mlir::ConversionTarget::getOpInfo(mlir::OperationName) const",
+    31999675,
+    32383371
+   ],
+   [
+    "llvm::DenseMapBase<llvm::DenseMap<mlir::TypeID, std::unique_ptr<(anonymous namespace)::ParametricStorageUniquer, std::default_delete<(anonymous namespace)::ParametricStorageUniquer> >, llvm::DenseMapI",
+    1304184,
+    945415
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::IntegerAttrStorage, mlir::Type&, llvm::APInt&>(llvm::function_ref<void (ml",
+    1025483,
+    1347999
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 0,
+     "subject": "Remove recursion from helper function in 'SumOfSlatersPrep' decomposition (#10055)",
+     "pull_request": 10055,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10055"
+    },
+    {
+     "score": 0,
+     "subject": "Speed up SpecialUnitary.compute_matrix for more than five wires (#10253)",
+     "pull_request": 10253,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10253"
+    },
+    {
+     "score": 0,
+     "subject": "Add the pass name to qp.decompose transform (#10242)",
+     "pull_request": 10242,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10242"
+    },
+    {
+     "score": 0,
+     "subject": "HelioXv022 docs/sync installation guide (#10232)",
+     "pull_request": 10232,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10232"
+    },
+    {
+     "score": 0,
+     "subject": "Remove tape support from 'qp.specs' (#9988)",
+     "pull_request": 9988,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9988"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Accelerate PBC layer commutation with symplectic bases (#3095)",
+     "pull_request": 3095,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3095"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate specs integration tests to PennyLane (#3107)",
+     "pull_request": 3107,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3107"
+    },
+    {
+     "score": 0,
+     "subject": "Decompose lowering emits calls instead of inlining (#3292)",
+     "pull_request": 3292,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3292"
+    },
+    {
+     "score": 0,
+     "subject": "Support configurable message sizes over the memcpy transport (#3281)",
+     "pull_request": 3281,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3281"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 5,
+   "pennylane-catalyst": 4
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives 7% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 5757814616
+  }
+ },
+ "problems": [],
+ "run": "47928688913",
+ "recorded_at": "2026-12-07T22:18:38+00:00"
+}
