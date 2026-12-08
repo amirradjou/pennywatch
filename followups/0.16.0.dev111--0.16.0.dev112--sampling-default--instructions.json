@@ -1,0 +1,424 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev111..catalyst-0.16.0.dev112/sampling/default/instructions",
+ "name": "0.16.0.dev111--0.16.0.dev112--sampling-default--instructions",
+ "before": "0.16.0.dev111",
+ "after": "0.16.0.dev112",
+ "cell": "sampling/default",
+ "metric": "instructions",
+ "first": {
+  "before": 4290360620,
+  "after": 4240513350,
+  "change_pct": -1.1618433603840044
+ },
+ "second": {
+  "before": 4291925535,
+  "after": 4241283562,
+  "change_pct": -1.1799359655013213,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "sampling/default",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev111",
+   "runs": [
+    4291679420,
+    4291362822,
+    4295604757
+   ],
+   "net": 4291679420
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev112",
+   "runs": [
+    4241438236,
+    4241557915,
+    4240350870
+   ],
+   "net": 4241438236
+  },
+  "packages": [
+   "cachetools 7.2.0 ? 7.2.1",
+   "pennylane 0.46.0.dev107 ? 0.46.0.dev115",
+   "pennylane-catalyst 0.16.0.dev111 ? 0.16.0.dev112"
+  ],
+  "python_functions": [
+   [
+    "pennylane/wires.py:<genexpr>",
+    48184,
+    25498
+   ],
+   [
+    "pennylane/wires.py:labels",
+    22054,
+    4084
+   ],
+   [
+    "~:<method 'extend' of 'list' objects>",
+    1415,
+    19385
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    73055,
+    59730
+   ],
+   [
+    "pennylane/math/interface_utils.py:_get_interface_of_single_tensor",
+    28928,
+    16002
+   ],
+   [
+    "pennylane/math/interface_utils.py:get_interface",
+    28231,
+    15305
+   ],
+   [
+    "~:<method 'split' of 'str' objects>",
+    28952,
+    16026
+   ],
+   [
+    "pennylane/wires.py:__len__",
+    11665,
+    23512
+   ],
+   [
+    "pennylane/wires.py:__init__",
+    21940,
+    33749
+   ],
+   [
+    "pennylane/wires.py:__new__",
+    21940,
+    33749
+   ],
+   [
+    "~:<built-in method builtins.any>",
+    794,
+    9723
+   ],
+   [
+    "~:<built-in method builtins.isinstance>",
+    130918,
+    124381
+   ],
+   [
+    "pennylane/wires.py:_process",
+    12371,
+    6248
+   ],
+   [
+    "~:<built-in method __new__ of type object at 0x>",
+    22622,
+    16499
+   ],
+   [
+    "pennylane/wires.py:__iter__",
+    16346,
+    22070
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    606182205,
+    581684221
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    311063358,
+    299973660
+   ],
+   [
+    "__tls_get_addr",
+    88352225,
+    83428658
+   ],
+   [
+    "PyObject_GC_Del",
+    14686456,
+    13198281
+   ],
+   [
+    "_PyObject_FastCallDictTstate",
+    3564915,
+    4911141
+   ],
+   [
+    "PyUnicode_New",
+    3450198,
+    2216476
+   ],
+   [
+    "PyFunction_NewWithQualName",
+    4615517,
+    3609288
+   ],
+   [
+    "PySequence_Tuple",
+    2844002,
+    1906150
+   ],
+   [
+    "_PyUnicode_FromASCII",
+    939344,
+    8648
+   ],
+   [
+    "PyObject_RichCompare",
+    7236361,
+    6428009
+   ],
+   [
+    "_PyObject_GC_NewVar",
+    2957268,
+    2148966
+   ],
+   [
+    "_PyTuple_Resize",
+    1142454,
+    355886
+   ],
+   [
+    "PyUnicode_RichCompare",
+    2907143,
+    2180417
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    8279792,
+    8933590
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    7932024,
+    8565240
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 93623,
+     "subject": "Cleanup now that jax is available by default (#10198)",
+     "pull_request": 10198,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10198"
+    },
+    {
+     "score": 93621,
+     "subject": "Port 'QSVT' and 'BlockEncode' to 'Operator2' (#10223)",
+     "pull_request": 10223,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10223"
+    },
+    {
+     "score": 28679,
+     "subject": "Drop TensorFlow (#10229)",
+     "pull_request": 10229,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10229"
+    },
+    {
+     "score": 2804,
+     "subject": "Remove the 'qp.pulse' module (#10238)",
+     "pull_request": 10238,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10238"
+    },
+    {
+     "score": 2802,
+     "subject": "Add 'register_signature' for precompiling decomposition rules (#9921)",
+     "pull_request": 9921,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9921"
+    },
+    {
+     "score": 2802,
+     "subject": "Jax import cleanup (#10200)",
+     "pull_request": 10200,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10200"
+    },
+    {
+     "score": 2,
+     "subject": "BREAKING CHANGE: Remove 'fourier' module for PennyLane2 (#10212)",
+     "pull_request": 10212,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10212"
+    },
+    {
+     "score": 0,
+     "subject": "Add 'QubitizationTHC': walk operator for THC Hamiltonians (#10163)",
+     "pull_request": 10163,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10163"
+    },
+    {
+     "score": 0,
+     "subject": "Upgrade and debug THC functionalities (#10184)",
+     "pull_request": 10184,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10184"
+    },
+    {
+     "score": 0,
+     "subject": "Make Jax 0.7.1 a hard requirement (#10192)",
+     "pull_request": 10192,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10192"
+    },
+    {
+     "score": 0,
+     "subject": "Add an 'all_decomps' function to the decomposition module (#10187)",
+     "pull_request": 10187,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10187"
+    },
+    {
+     "score": 0,
+     "subject": "Fix broken installation link in backline docs (#10191)",
+     "pull_request": 10191,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10191"
+    },
+    {
+     "score": 0,
+     "subject": "Update test durations (#10203)",
+     "pull_request": 10203,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10203"
+    },
+    {
+     "score": 0,
+     "subject": "Update stable dependency files (#10206)",
+     "pull_request": 10206,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10206"
+    },
+    {
+     "score": 0,
+     "subject": "TCDQ fix complex coefficients bug (#10215)",
+     "pull_request": 10215,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10215"
+    },
+    {
+     "score": 0,
+     "subject": "Preserve wire labels in ZX optimization transforms (#10121)",
+     "pull_request": 10121,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10121"
+    },
+    {
+     "score": 0,
+     "subject": "Add general efficient multi-controlled decomposition (#10161)",
+     "pull_request": 10161,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10161"
+    },
+    {
+     "score": 0,
+     "subject": "Remove TensorFlow section from Gradients and training page (#10193)",
+     "pull_request": 10193,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10193"
+    },
+    {
+     "score": 0,
+     "subject": "Fix hardcoded URLs in 'CONTRIBUTING.md' (#10211)",
+     "pull_request": 10211,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10211"
+    },
+    {
+     "score": 0,
+     "subject": "Stop queuing/binding '(De)Allocate' of zero qubits; use 'allocate' with zero qubits in decompositions (#10219)",
+     "pull_request": 10219,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10219"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate 'IQP' to 'Operator2' (#10226)",
+     "pull_request": 10226,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10226"
+    },
+    {
+     "score": 0,
+     "subject": "Remove the pennylane.noise module (#10214)",
+     "pull_request": 10214,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10214"
+    },
+    {
+     "score": 0,
+     "subject": "feat: migrate 'QuantumPhaseEstimation' to 'Operator2' (#10209)",
+     "pull_request": 10209,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10209"
+    },
+    {
+     "score": 0,
+     "subject": "Fix 'ceil_log2' and 'floor_log2' for large inputs (#10101)",
+     "pull_request": 10101,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10101"
+    },
+    {
+     "score": 0,
+     "subject": "Improve the decomposition of 'OutSquare' (#9769)",
+     "pull_request": 9769,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9769"
+    },
+    {
+     "score": 0,
+     "subject": "Remove leftover mentions of CV features (#10236)",
+     "pull_request": 10236,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10236"
+    },
+    {
+     "score": 0,
+     "subject": "feat: update 'iterative_qpe' to be compatible with PennyLane2 (#10220)",
+     "pull_request": 10220,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10220"
+    },
+    {
+     "score": 0,
+     "subject": "Remove the qcut module (#10235)",
+     "pull_request": 10235,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10235"
+    },
+    {
+     "score": 0,
+     "subject": "ci: include nightly suffix in bump commit messages (#10244)",
+     "pull_request": 10244,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10244"
+    },
+    {
+     "score": 0,
+     "subject": "[Labs] Unbias the MMD loss tests (#10254)",
+     "pull_request": 10254,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10254"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "chore: restore LLL compatibility with 'pennylane-dev115' (#3299)",
+     "pull_request": 3299,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3299"
+    },
+    {
+     "score": 0,
+     "subject": "Fix infinite recursion in some ctrl decomp chains (#3294)",
+     "pull_request": 3294,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3294"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 36,
+   "pennylane-catalyst": 2
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "ef5885b235fbd0981afca17332372e52499598f4",
+     "before": 4288919274,
+     "after": 4241270478,
+     "pull_request": 10223,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10223",
+     "subject": "Port 'QSVT' and 'BlockEncode' to 'Operator2' (#10223)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 5,
+   "stopped": false,
+   "pennylane_alone": 4242022828,
+   "pennylane_share": 0.9883642869562946
+  }
+ },
+ "problems": [],
+ "run": "48154979134",
+ "recorded_at": "2026-12-08T21:13:17+00:00"
+}
