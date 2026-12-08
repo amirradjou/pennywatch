@@ -1,0 +1,14 @@
+{
+ "schema": 2,
+ "started_at": "2026-12-08T20:32:25+00:00",
+ "finished_at": "2026-12-08T20:32:25+00:00",
+ "stack": {
+  "id": "catalyst-0.16.0.dev166",
+  "pennylane-catalyst": "0.16.0.dev166"
+ },
+ "cells": [],
+ "valid": false,
+ "problems": [
+  "Catalyst 0.16.0.dev166 doesn't pin 'pennylane'"
+ ]
+}
