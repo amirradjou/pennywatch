@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev110..catalyst-0.16.0.dev111/grover/qjit/compile",
+ "name": "0.16.0.dev110--0.16.0.dev111--grover-qjit--compile",
+ "before": "0.16.0.dev110",
+ "after": "0.16.0.dev111",
+ "cell": "grover/qjit",
+ "metric": "compile",
+ "first": {
+  "before": 2322171748,
+  "after": 2306130217,
+  "change_pct": -0.6907986463023664
+ },
+ "second": {
+  "before": 2322167045,
+  "after": 2305610496,
+  "change_pct": -0.7129783809329703,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "grover/qjit",
+  "metric": "compile",
+  "before": {
+   "stack": "catalyst-0.16.0.dev110",
+   "runs": [
+    2322060186,
+    2322596309,
+    2322037671
+   ],
+   "net": 2322060186
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev111",
+   "runs": [
+    2305864649,
+    2305260049,
+    2305413753
+   ],
+   "net": 2305413753
+  },
+  "packages": [
+   "pennylane-catalyst 0.16.0.dev110 ? 0.16.0.dev111"
+  ],
+  "python_functions": [],
+  "c_functions": [
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    30442036,
+    18336659
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    12033449,
+    7172640
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    23921237,
+    24570586
+   ],
+   [
+    "AddNodeIDNode(llvm::FoldingSetNodeID&, llvm::SDNode const*)",
+    8533243,
+    8214294
+   ],
+   [
+    "???",
+    636576951,
+    636857920
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    4663400,
+    4925245
+   ],
+   [
+    "llvm::SmallVectorTemplateBase<unsigned int, true>::push_back(unsigned int)",
+    2533755,
+    2713221
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetImpl<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::DenseMap<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::detail::DenseS",
+    1294038,
+    1420220
+   ],
+   [
+    "mlir::RegisteredOperationName::lookup(mlir::TypeID, mlir::MLIRContext*)",
+    256801,
+    158488
+   ],
+   [
+    "mlir::detail::AttributeUniquer::initializeAttributeStorage(mlir::AttributeStorage*, mlir::MLIRContext*, mlir::TypeID)",
+    554589,
+    456421
+   ],
+   [
+    "llvm::DenseMapBase<llvm::DenseMap<mlir::TypeID, mlir::RegisteredOperationName, llvm::DenseMapInfo<mlir::TypeID, void>, llvm::detail::DenseMapPair<mlir::TypeID, mlir::RegisteredOperationName> >, mlir::",
+    1012365,
+    920735
+   ],
+   [
+    "llvm::FoldingSetBase::FindNodeOrInsertPos(llvm::FoldingSetNodeID const&, void*&, llvm::FoldingSetBase::FoldingSetInfo const&)",
+    2922143,
+    2839777
+   ],
+   [
+    "nanobind::detail::nb_type_put(std::type_info const*, void*, nanobind::rv_policy, nanobind::detail::cleanup_list*, bool*)",
+    1607739,
+    1525519
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetPair<mlir::Operation*>*, bool> llvm::DenseMapBase<llvm::DenseMap<mlir::Operation*, llvm::detail::DenseSetEmpty, llvm::DenseMapInfo<mlir::Operation*, void>, llvm::detail",
+    7778778,
+    7705567
+   ],
+   [
+    "mlir::MLIRContext::getOrLoadDialect(llvm::StringRef)",
+    267793,
+    199753
+   ]
+  ],
+  "candidates": {
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "'graph-decomposition' Backlog Fixes (#3280)",
+     "pull_request": 3280,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3280"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane-catalyst": 1
+  },
+  "bisect": null
+ },
+ "problems": [],
+ "run": "48431195349",
+ "recorded_at": "2026-12-09T23:54:11+00:00"
+}

@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev110..catalyst-0.16.0.dev111/sampling/qjit/compile",
+ "name": "0.16.0.dev110--0.16.0.dev111--sampling-qjit--compile",
+ "before": "0.16.0.dev110",
+ "after": "0.16.0.dev111",
+ "cell": "sampling/qjit",
+ "metric": "compile",
+ "first": {
+  "before": 3056048027,
+  "after": 3038844926,
+  "change_pct": -0.5629198509974856
+ },
+ "second": {
+  "before": 3055453878,
+  "after": 3039893907,
+  "change_pct": -0.5092523605751512,
+  "host": "AMD EPYC 7763 64-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "sampling/qjit",
+  "metric": "compile",
+  "before": {
+   "stack": "catalyst-0.16.0.dev110",
+   "runs": [
+    3056237267,
+    3056507256,
+    3055424825
+   ],
+   "net": 3056237267
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev111",
+   "runs": [
+    3039915067,
+    3040336912,
+    3037665486
+   ],
+   "net": 3039915067
+  },
+  "packages": [
+   "pennylane-catalyst 0.16.0.dev110 ? 0.16.0.dev111"
+  ],
+  "python_functions": [],
+  "c_functions": [
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    27008326,
+    14745685
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    10685342,
+    5751095
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    20394958,
+    21378322
+   ],
+   [
+    "???",
+    1080787732,
+    1081305290
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetImpl<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::DenseMap<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::detail::DenseS",
+    1661509,
+    1343247
+   ],
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    13867914,
+    13618986
+   ],
+   [
+    "llvm::DenseMapBase<llvm::DenseMap<mlir::TypeID, std::unique_ptr<(anonymous namespace)::ParametricStorageUniquer, std::default_delete<(anonymous namespace)::ParametricStorageUniquer> >, llvm::DenseMapI",
+    674904,
+    907585
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    4433501,
+    4626302
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::DictionaryAttrStorage, llvm::ArrayRef<mlir::NamedAttribute>&>(llvm::functi",
+    1100587,
+    1259500
+   ],
+   [
+    "AddNodeIDNode(llvm::FoldingSetNodeID&, llvm::SDNode const*)",
+    1437997,
+    1298402
+   ],
+   [
+    "llvm::SmallPtrSetImplBase::insert_imp_big(void const*)",
+    2936243,
+    3054001
+   ],
+   [
+    "mlir::PatternApplicator::matchAndRewrite(mlir::Operation*, mlir::PatternRewriter&, llvm::function_ref<bool (mlir::Pattern const&)>, llvm::function_ref<void (mlir::Pattern const&)>, llvm::function_ref<",
+    5446198,
+    5562893
+   ],
+   [
+    "mlir::detail::AttributeUniquer::initializeAttributeStorage(mlir::AttributeStorage*, mlir::MLIRContext*, mlir::TypeID)",
+    514716,
+    415793
+   ],
+   [
+    "mlir::RegisteredOperationName::lookup(mlir::TypeID, mlir::MLIRContext*)",
+    256836,
+    158691
+   ],
+   [
+    "llvm::DenseMapBase<llvm::DenseMap<mlir::TypeID, mlir::RegisteredOperationName, llvm::DenseMapInfo<mlir::TypeID, void>, llvm::detail::DenseMapPair<mlir::TypeID, mlir::RegisteredOperationName> >, mlir::",
+    1012365,
+    920735
+   ]
+  ],
+  "candidates": {
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "'graph-decomposition' Backlog Fixes (#3280)",
+     "pull_request": 3280,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3280"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane-catalyst": 1
+  },
+  "bisect": null
+ },
+ "problems": [],
+ "run": "48431195349",
+ "recorded_at": "2026-12-09T23:54:11+00:00"
+}
