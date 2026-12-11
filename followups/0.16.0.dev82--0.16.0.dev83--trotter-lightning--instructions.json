@@ -1,0 +1,300 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev82..catalyst-0.16.0.dev83/trotter/lightning/instructions",
+ "name": "0.16.0.dev82--0.16.0.dev83--trotter-lightning--instructions",
+ "before": "0.16.0.dev82",
+ "after": "0.16.0.dev83",
+ "cell": "trotter/lightning",
+ "metric": "instructions",
+ "first": {
+  "before": 6522929309,
+  "after": 6771513908,
+  "change_pct": 3.8109350450420463
+ },
+ "second": {
+  "before": 6532572397,
+  "after": 6765894019,
+  "change_pct": 3.5716653076382276,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "trotter/lightning",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev82",
+   "runs": [
+    6519812056,
+    6532726861,
+    6537096129
+   ],
+   "net": 6532726861
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev83",
+   "runs": [
+    6790065309,
+    6761845470,
+    6765803757
+   ],
+   "net": 6765803757
+  },
+  "packages": [
+   "pennylane 0.46.0.dev80 ? 0.46.0.dev84",
+   "pennylane-catalyst 0.16.0.dev82 ? 0.16.0.dev83"
+  ],
+  "python_functions": [
+   [
+    "~:<built-in method builtins.isinstance>",
+    318105,
+    427601
+   ],
+   [
+    "pennylane/wires.py:__new__",
+    0,
+    54748
+   ],
+   [
+    "~:<built-in method __new__ of type object at 0x>",
+    10252,
+    65000
+   ],
+   [
+    "pennylane/typing.py:shape_fixed",
+    0,
+    11228
+   ],
+   [
+    "<frozen abc>:__subclasscheck__",
+    772,
+    778
+   ],
+   [
+    "~:<built-in method _abc._abc_subclasscheck>",
+    772,
+    778
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    3090807702,
+    3252087600
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    1642738765,
+    1694190790
+   ],
+   [
+    "__tls_get_addr",
+    441613480,
+    460261626
+   ],
+   [
+    "_PyType_Lookup",
+    190631471,
+    202960750
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    112147890,
+    119683174
+   ],
+   [
+    "_PyObject_LookupAttr",
+    12494092,
+    16216956
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    34524648,
+    37864642
+   ],
+   [
+    "_PyObject_FastCallDictTstate",
+    11380169,
+    14674631
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    35980353,
+    38609633
+   ],
+   [
+    "PyObject_Vectorcall",
+    25961974,
+    27989850
+   ],
+   [
+    "PyObject_GetAttr",
+    51177716,
+    52711044
+   ],
+   [
+    "_PyDict_Next",
+    8004839,
+    9125285
+   ],
+   [
+    "__memset_avx2_unaligned_erms",
+    27715547,
+    28549608
+   ],
+   [
+    "_PyFunction_Vectorcall",
+    12161817,
+    12721952
+   ],
+   [
+    "__memcmp_avx2_movbe",
+    4752329,
+    4684785
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 65976,
+     "subject": "Improved interface parity between AbstractWires and Wires (#10056)",
+     "pull_request": 10056,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10056"
+    },
+    {
+     "score": 0,
+     "subject": "unbias MMD grad (#10025)",
+     "pull_request": 10025,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10025"
+    },
+    {
+     "score": 0,
+     "subject": "Make 'None' a pytree (#10045)",
+     "pull_request": 10045,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10045"
+    },
+    {
+     "score": 0,
+     "subject": "Fix triton requiring device to have GPU even for x-compiling (#10046)",
+     "pull_request": 10046,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10046"
+    },
+    {
+     "score": 0,
+     "subject": "MultiX template implementation (#10033)",
+     "pull_request": 10033,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10033"
+    },
+    {
+     "score": 0,
+     "subject": "Update test durations (#10050)",
+     "pull_request": 10050,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10050"
+    },
+    {
+     "score": 0,
+     "subject": "Remove plxpr decompsition (#9915)",
+     "pull_request": 9915,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9915"
+    },
+    {
+     "score": 0,
+     "subject": "Port labs.templates.trotter_fragmented to new Operator2 TrotterCDF and TrotterCGF templates (#10015)",
+     "pull_request": 10015,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10015"
+    },
+    {
+     "score": 0,
+     "subject": "chore: remove unnecessary 'BasisState._primitive'  (#10042)",
+     "pull_request": 10042,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10042"
+    },
+    {
+     "score": 0,
+     "subject": "Improve 'assert_valid' for capture (#10058)",
+     "pull_request": 10058,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10058"
+    },
+    {
+     "score": 0,
+     "subject": "feat: update 'assert_valid' tests for 'BasisState' and 'MultiX' (#10073)",
+     "pull_request": 10073,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10073"
+    },
+    {
+     "score": 0,
+     "subject": "Add CDF and CGF as numeric Hamiltonian data (#10048)",
+     "pull_request": 10048,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10048"
+    },
+    {
+     "score": 0,
+     "subject": "Make 'SemiAdder' decomposition compatible with capture. (#10068)",
+     "pull_request": 10068,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10068"
+    },
+    {
+     "score": 0,
+     "subject": "Improve specs JSON parser to handle intermediate float values (#10044)",
+     "pull_request": 10044,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10044"
+    },
+    {
+     "score": 0,
+     "subject": "fix OutMultiplier jit issue (#10057)",
+     "pull_request": 10057,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10057"
+    },
+    {
+     "score": 0,
+     "subject": "Make 'controlled_two_qubit_unitary_rule' capture compatible (#10072)",
+     "pull_request": 10072,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10072"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "[CI] Migrate lit configs to lit's internal shell (#3153)",
+     "pull_request": 3153,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3153"
+    },
+    {
+     "score": 0,
+     "subject": "Remove global phases (#3143)",
+     "pull_request": 3143,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3143"
+    },
+    {
+     "score": 0,
+     "subject": "Concretize resource counts for resolvable nested loops (#3140)",
+     "pull_request": 3140,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3140"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 16,
+   "pennylane-catalyst": 3
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "096db8fcec0ed3df8ee8b3e6be2086f804b240ed",
+     "before": 6530945307,
+     "after": 6766308162,
+     "pull_request": 10056,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10056",
+     "subject": "Improved interface parity between AbstractWires and Wires (#10056)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 4,
+   "stopped": false,
+   "pennylane_alone": 6777436146,
+   "pennylane_share": 1.0499079454018472
+  }
+ },
+ "problems": [],
+ "run": "48691877541",
+ "recorded_at": "2026-12-11T02:02:33+00:00"
+}

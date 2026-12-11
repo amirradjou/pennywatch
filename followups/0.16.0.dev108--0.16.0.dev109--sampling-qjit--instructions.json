@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev108..catalyst-0.16.0.dev109/sampling/qjit/instructions",
+ "name": "0.16.0.dev108--0.16.0.dev109--sampling-qjit--instructions",
+ "before": "0.16.0.dev108",
+ "after": "0.16.0.dev109",
+ "cell": "sampling/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 3634109015,
+  "after": 3656447329,
+  "change_pct": 0.6146847523780186
+ },
+ "second": {
+  "before": 3633968030,
+  "after": 3655111745,
+  "change_pct": 0.5818354709080916,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "sampling/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev108",
+   "runs": [
+    3632700504,
+    3631914659,
+    3634696880
+   ],
+   "net": 3632700504
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev109",
+   "runs": [
+    3656328888,
+    3654677604,
+    3657151409
+   ],
+   "net": 3656328888
+  },
+  "packages": [
+   "pennylane-catalyst 0.16.0.dev108 ? 0.16.0.dev109"
+  ],
+  "python_functions": [],
+  "c_functions": [
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    14304041,
+    27008326
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    5559327,
+    10685342
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    17482326,
+    20394958
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    3196062,
+    4451485
+   ],
+   [
+    "???",
+    1083476222,
+    1084151007
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    9491758,
+    8937200
+   ],
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    13505970,
+    13867914
+   ],
+   [
+    "mlir::RegisteredOperationName::insert(std::unique_ptr<mlir::OperationName::Impl, std::default_delete<mlir::OperationName::Impl> >, llvm::ArrayRef<llvm::StringRef>)",
+    3363153,
+    3630668
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetImpl<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::DenseMap<(anonymous namespace)::ParametricStorageUniquer::HashedStorage, llvm::detail::DenseS",
+    1298905,
+    1508643
+   ],
+   [
+    "nanobind::detail::inst_dealloc(_object*)",
+    3835582,
+    3651619
+   ],
+   [
+    "std::pair<tsl::detail_robin_hash::robin_hash<std::pair<void*, void*>, tsl::robin_map<void*, void*, nanobind::detail::ptr_hash, std::equal_to<void*>, std::allocator<std::pair<void*, void*> >, false, ts",
+    2650343,
+    2472896
+   ],
+   [
+    "mlir::PatternApplicator::matchAndRewrite(mlir::Operation*, mlir::PatternRewriter&, llvm::function_ref<bool (mlir::Pattern const&)>, llvm::function_ref<void (mlir::Pattern const&)>, llvm::function_ref<",
+    5272000,
+    5446198
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetPair<mlir::Operation*>*, bool> llvm::DenseMapBase<llvm::DenseMap<mlir::Operation*, llvm::detail::DenseSetEmpty, llvm::DenseMapInfo<mlir::Operation*, void>, llvm::detail",
+    6238633,
+    6074157
+   ],
+   [
+    "llvm::DenseMapBase<llvm::DenseMap<mlir::TypeID, mlir::RegisteredOperationName, llvm::DenseMapInfo<mlir::TypeID, void>, llvm::detail::DenseMapPair<mlir::TypeID, mlir::RegisteredOperationName> >, mlir::",
+    862136,
+    1012365
+   ],
+   [
+    "(anonymous namespace)::ConversionValueMapping::lookup(llvm::SmallVector<mlir::Value, 1u> const&) const",
+    1290765,
+    1434860
+   ]
+  ],
+  "candidates": {
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Value semantics conversion preserves compiler hints (#3288)",
+     "pull_request": 3288,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3288"
+    },
+    {
+     "score": 0,
+     "subject": "Add guard for scf unsupported ops in conversion passes (#3238)",
+     "pull_request": 3238,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3238"
+    },
+    {
+     "score": 0,
+     "subject": "Fix CNOT decomposition in 'ions-decomposition' (#3277)",
+     "pull_request": 3277,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3277"
+    },
+    {
+     "score": 0,
+     "subject": "Adding PBC reference semantics (#3136)",
+     "pull_request": 3136,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3136"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane-catalyst": 4
+  },
+  "bisect": null
+ },
+ "problems": [],
+ "run": "48691877541",
+ "recorded_at": "2026-12-11T02:02:33+00:00"
+}
