@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev105..catalyst-0.16.0.dev106/variational/qjit/compile",
+ "name": "0.16.0.dev105--0.16.0.dev106--variational-qjit--compile",
+ "before": "0.16.0.dev105",
+ "after": "0.16.0.dev106",
+ "cell": "variational/qjit",
+ "metric": "compile",
+ "first": {
+  "before": 5755253541,
+  "after": 5723570945,
+  "change_pct": -0.5504987013047389
+ },
+ "second": {
+  "before": 5745562593,
+  "after": 5723327518,
+  "change_pct": -0.386995609917986,
+  "host": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz"
+ },
+ "confirmed": false,
+ "explanation": null,
+ "problems": [],
+ "run": "48913959598",
+ "recorded_at": "2026-12-12T01:58:17+00:00"
+}
