@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev102..catalyst-0.16.0.dev103/grover/qjit/instructions",
+ "name": "0.16.0.dev102--0.16.0.dev103--grover-qjit--instructions",
+ "before": "0.16.0.dev102",
+ "after": "0.16.0.dev103",
+ "cell": "grover/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 3347885806,
+  "after": 3328241588,
+  "change_pct": -0.58676487605384
+ },
+ "second": {
+  "before": 3347652789,
+  "after": 3328481077,
+  "change_pct": -0.572691172244506,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "grover/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev102",
+   "runs": [
+    3347329072,
+    3347591004,
+    3347594465
+   ],
+   "net": 3347591004
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev103",
+   "runs": [
+    3328239456,
+    3328051218,
+    3327425813
+   ],
+   "net": 3328051218
+  },
+  "packages": [
+   "pennylane 0.46.0.dev105 ? 0.46.0.dev106",
+   "pennylane-catalyst 0.16.0.dev102 ? 0.16.0.dev103"
+  ],
+  "python_functions": [],
+  "c_functions": [
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    20945366,
+    18087230
+   ],
+   [
+    "bool llvm::detail::UniqueFunctionBase<bool, mlir::TypeID>::CallImpl<mlir::Op<catalyst::quantum::CustomOp, mlir::OpTrait::ZeroRegions, mlir::OpTrait::VariadicResults, mlir::OpTrait::ZeroSuccessors, mli",
+    33241671,
+    30966003
+   ],
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    20379317,
+    18482810
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    8213845,
+    7069597
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetPair<mlir::Operation*>*, bool> llvm::DenseMapBase<llvm::DenseMap<mlir::Operation*, llvm::detail::DenseSetEmpty, llvm::DenseMapInfo<mlir::Operation*, void>, llvm::detail",
+    8444035,
+    7636333
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    13141731,
+    12344301
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    23577599,
+    23004020
+   ],
+   [
+    "mlir::PatternApplicator::matchAndRewrite(mlir::Operation*, mlir::PatternRewriter&, llvm::function_ref<bool (mlir::Pattern const&)>, llvm::function_ref<void (mlir::Pattern const&)>, llvm::function_ref<",
+    7323326,
+    7877509
+   ],
+   [
+    "processValue(mlir::Value, (anonymous namespace)::LiveMap&)",
+    3819330,
+    3333529
+   ],
+   [
+    "llvm::detail::UniqueFunctionBase<bool, mlir::TypeID>::~UniqueFunctionBase()",
+    9821069,
+    9365126
+   ],
+   [
+    "mlir::RegisteredOperationName::insert(std::unique_ptr<mlir::OperationName::Impl, std::default_delete<mlir::OperationName::Impl> >, llvm::ArrayRef<llvm::StringRef>)",
+    3345853,
+    3780493
+   ],
+   [
+    "propagateLiveness(mlir::Region&, (anonymous namespace)::LiveMap&) [clone .part.0]",
+    5627051,
+    5193865
+   ],
+   [
+    "mlir::Operation::fold(llvm::SmallVectorImpl<mlir::OpFoldResult>&)",
+    9672123,
+    9303861
+   ],
+   [
+    "mlir::RegisteredOperationName::Model<catalyst::quantum::CustomOp>::hasTrait(mlir::TypeID)",
+    4957081,
+    4617727
+   ],
+   [
+    "llvm::SmallVectorTemplateBase<unsigned int, true>::push_back(unsigned int)",
+    2150778,
+    2487975
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 0,
+     "subject": "[capture=False] Respect 'fixed_decomp' for 'MultiControlledX' (#10183)",
+     "pull_request": 10183,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10183"
+    },
+    {
+     "score": 0,
+     "subject": "fix operator type mismatches in decomposition rules (#10166)",
+     "pull_request": 10166,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10166"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "add regression tests for new 'BasisRotation' decompositions (PL #10166) (#3254)",
+     "pull_request": 3254,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3254"
+    },
+    {
+     "score": 0,
+     "subject": "Improve uniqueness verification for decomposition rule lowering (#3261)",
+     "pull_request": 3261,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3261"
+    },
+    {
+     "score": 0,
+     "subject": "Improve casting safety in 'to-ppr' (#3262)",
+     "pull_request": 3262,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3262"
+    },
+    {
+     "score": 0,
+     "subject": "Combine ctrl/adjoint region lowering into a single greedy lower-modifiers pass (#3257)",
+     "pull_request": 3257,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3257"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 2,
+   "pennylane-catalyst": 4
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives -5% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 3348624841
+  }
+ },
+ "problems": [],
+ "run": "49044497680",
+ "recorded_at": "2026-12-13T00:40:23+00:00"
+}

@@ -1,0 +1,178 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev102..catalyst-0.16.0.dev103/qft/qjit/compile",
+ "name": "0.16.0.dev102--0.16.0.dev103--qft-qjit--compile",
+ "before": "0.16.0.dev102",
+ "after": "0.16.0.dev103",
+ "cell": "qft/qjit",
+ "metric": "compile",
+ "first": {
+  "before": 1193284226,
+  "after": 1185616044,
+  "change_pct": -0.6426115281607686
+ },
+ "second": {
+  "before": 1193449695,
+  "after": 1185635490,
+  "change_pct": -0.6547578027576604,
+  "host": "AMD EPYC 7763 64-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "qft/qjit",
+  "metric": "compile",
+  "before": {
+   "stack": "catalyst-0.16.0.dev102",
+   "runs": [
+    1193564071,
+    1193292822,
+    1193541285
+   ],
+   "net": 1193541285
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev103",
+   "runs": [
+    1185721636,
+    1185883010,
+    1185431741
+   ],
+   "net": 1185721636
+  },
+  "packages": [
+   "pennylane 0.46.0.dev105 ? 0.46.0.dev106",
+   "pennylane-catalyst 0.16.0.dev102 ? 0.16.0.dev103"
+  ],
+  "python_functions": [],
+  "c_functions": [
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    15014670,
+    13935680
+   ],
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    5536392,
+    4870663
+   ],
+   [
+    "mlir::RegisteredOperationName::insert(std::unique_ptr<mlir::OperationName::Impl, std::default_delete<mlir::OperationName::Impl> >, llvm::ArrayRef<llvm::StringRef>)",
+    3345173,
+    3778913
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    9304757,
+    8909600
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    1990317,
+    1709216
+   ],
+   [
+    "mlir::wouldOpBeTriviallyDead(mlir::Operation*)",
+    4648651,
+    4388121
+   ],
+   [
+    "llvm::detail::UniqueFunctionBase<bool, mlir::TypeID>::~UniqueFunctionBase()",
+    6226877,
+    5975773
+   ],
+   [
+    "mlir::detail::InterfaceMap::lookup(mlir::TypeID) const",
+    6036266,
+    5799867
+   ],
+   [
+    "malloc_consolidate",
+    2644444,
+    2854832
+   ],
+   [
+    "mlir::OpInterface<mlir::MemoryEffectOpInterface, mlir::detail::MemoryEffectOpInterfaceInterfaceTraits>::getInterfaceFor(mlir::Operation*)",
+    3221036,
+    3031736
+   ],
+   [
+    "mlir::Operation::fold(llvm::SmallVectorImpl<mlir::OpFoldResult>&)",
+    4843523,
+    4662665
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::processWorklist()",
+    4199585,
+    4024084
+   ],
+   [
+    "mlir::detail::TypeIDResolver<mlir::OpTrait::OpInvariants<mlir::TypeID::get<mlir::OpTrait::OpInvariants>()::Empty>, void>::resolveTypeID()",
+    3998485,
+    3829134
+   ],
+   [
+    "mlir::detail::TypeIDResolver<mlir::OpTrait::ZeroSuccessors<mlir::TypeID::get<mlir::OpTrait::ZeroSuccessors>()::Empty>, void>::resolveTypeID()",
+    3943547,
+    3774196
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addToWorklist(mlir::Operation*)",
+    3665056,
+    3496390
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 0,
+     "subject": "[capture=False] Respect 'fixed_decomp' for 'MultiControlledX' (#10183)",
+     "pull_request": 10183,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10183"
+    },
+    {
+     "score": 0,
+     "subject": "fix operator type mismatches in decomposition rules (#10166)",
+     "pull_request": 10166,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10166"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "add regression tests for new 'BasisRotation' decompositions (PL #10166) (#3254)",
+     "pull_request": 3254,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3254"
+    },
+    {
+     "score": 0,
+     "subject": "Improve uniqueness verification for decomposition rule lowering (#3261)",
+     "pull_request": 3261,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3261"
+    },
+    {
+     "score": 0,
+     "subject": "Improve casting safety in 'to-ppr' (#3262)",
+     "pull_request": 3262,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3262"
+    },
+    {
+     "score": 0,
+     "subject": "Combine ctrl/adjoint region lowering into a single greedy lower-modifiers pass (#3257)",
+     "pull_request": 3257,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3257"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 2,
+   "pennylane-catalyst": 4
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives -10% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 1194341342
+  }
+ },
+ "problems": [],
+ "run": "49044497680",
+ "recorded_at": "2026-12-13T00:40:23+00:00"
+}
