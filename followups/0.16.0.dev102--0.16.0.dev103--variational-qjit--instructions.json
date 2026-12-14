@@ -1,0 +1,229 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev102..catalyst-0.16.0.dev103/variational/qjit/instructions",
+ "name": "0.16.0.dev102--0.16.0.dev103--variational-qjit--instructions",
+ "before": "0.16.0.dev102",
+ "after": "0.16.0.dev103",
+ "cell": "variational/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 7328741850,
+  "after": 7287804528,
+  "change_pct": -0.5585859460993294
+ },
+ "second": {
+  "before": 7323280787,
+  "after": 7275980094,
+  "change_pct": -0.6458948437968722,
+  "host": "INTEL(R) XEON(R) PLATINUM 8573C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev102",
+   "runs": [
+    7323509047,
+    7322522146,
+    7322407970
+   ],
+   "net": 7322522146
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev103",
+   "runs": [
+    7276194384,
+    7276321736,
+    7275396473
+   ],
+   "net": 7276194384
+  },
+  "packages": [
+   "pennylane 0.46.0.dev105 ? 0.46.0.dev106",
+   "pennylane-catalyst 0.16.0.dev102 ? 0.16.0.dev103"
+  ],
+  "python_functions": [
+   [
+    "~:<method 'append' of 'list' objects>",
+    25365,
+    25345
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:__len__",
+    774,
+    764
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:_key_from_fd",
+    774,
+    764
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:get_map",
+    774,
+    764
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:select",
+    773,
+    763
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_check_timeout",
+    773,
+    763
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_remaining_time",
+    775,
+    765
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    31953,
+    31943
+   ],
+   [
+    "~:<built-in method posix.read>",
+    776,
+    766
+   ],
+   [
+    "~:<method 'poll' of 'select.poll' objects>",
+    773,
+    763
+   ]
+  ],
+  "c_functions": [
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    172228679,
+    144729862
+   ],
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    66469146,
+    64776217
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    15584764,
+    14076470
+   ],
+   [
+    "???",
+    674195388,
+    673235854
+   ],
+   [
+    "bool llvm::DenseMapBase<llvm::DenseMap<mlir::Value, llvm::SetVector<mlir::Value, llvm::SmallVector<mlir::Value, 0u>, llvm::DenseSet<mlir::Value, llvm::DenseMapInfo<mlir::Value, void> >, 0u>, llvm::Den",
+    6761062,
+    6025914
+   ],
+   [
+    "bool llvm::detail::UniqueFunctionBase<bool, mlir::TypeID>::CallImpl<mlir::Op<catalyst::quantum::CustomOp, mlir::OpTrait::ZeroRegions, mlir::OpTrait::VariadicResults, mlir::OpTrait::ZeroSuccessors, mli",
+    19475487,
+    18797415
+   ],
+   [
+    "bool llvm::detail::UniqueFunctionBase<bool, mlir::TypeID>::CallImpl<mlir::Op<mlir::stablehlo::SliceOp, mlir::OpTrait::ZeroRegions, mlir::OpTrait::OneResult, mlir::OpTrait::OneTypedResult<mlir::RankedT",
+    4222526,
+    3546878
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::processWorklist()",
+    19597758,
+    18949241
+   ],
+   [
+    "std::pair<llvm::detail::DenseSetPair<mlir::Operation*>*, bool> llvm::DenseMapBase<llvm::DenseMap<mlir::Operation*, llvm::detail::DenseSetEmpty, llvm::DenseMapInfo<mlir::Operation*, void>, llvm::detail",
+    18210844,
+    17572716
+   ],
+   [
+    "std::_Rb_tree_decrement(std::_Rb_tree_node_base*)",
+    1107301,
+    1744544
+   ],
+   [
+    "_int_malloc",
+    128163872,
+    128781682
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    5105761,
+    5718124
+   ],
+   [
+    "llvm::detail::UniqueFunctionBase<bool, mlir::TypeID>::~UniqueFunctionBase()",
+    25585521,
+    24997129
+   ],
+   [
+    "propagateLiveness(mlir::Region&, (anonymous namespace)::LiveMap&) [clone .part.0]",
+    14953105,
+    14372083
+   ],
+   [
+    "bool llvm::detail::UniqueFunctionBase<bool, mlir::TypeID>::CallImpl<mlir::Op<mlir::stablehlo::ReshapeOp, mlir::OpTrait::ZeroRegions, mlir::OpTrait::OneResult, mlir::OpTrait::OneTypedResult<mlir::Ranke",
+    3574530,
+    2993922
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 0,
+     "subject": "[capture=False] Respect 'fixed_decomp' for 'MultiControlledX' (#10183)",
+     "pull_request": 10183,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10183"
+    },
+    {
+     "score": 0,
+     "subject": "fix operator type mismatches in decomposition rules (#10166)",
+     "pull_request": 10166,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10166"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "add regression tests for new 'BasisRotation' decompositions (PL #10166) (#3254)",
+     "pull_request": 3254,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3254"
+    },
+    {
+     "score": 0,
+     "subject": "Improve uniqueness verification for decomposition rule lowering (#3261)",
+     "pull_request": 3261,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3261"
+    },
+    {
+     "score": 0,
+     "subject": "Improve casting safety in 'to-ppr' (#3262)",
+     "pull_request": 3262,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3262"
+    },
+    {
+     "score": 0,
+     "subject": "Combine ctrl/adjoint region lowering into a single greedy lower-modifiers pass (#3257)",
+     "pull_request": 3257,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3257"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 2,
+   "pennylane-catalyst": 4
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives -3% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 7323716715
+  }
+ },
+ "problems": [],
+ "run": "49181418797",
+ "recorded_at": "2026-12-14T00:28:29+00:00"
+}
