@@ -1,0 +1,287 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev99..catalyst-0.16.0.dev100/variational/qjit/compile",
+ "name": "0.16.0.dev99--0.16.0.dev100--variational-qjit--compile",
+ "before": "0.16.0.dev99",
+ "after": "0.16.0.dev100",
+ "cell": "variational/qjit",
+ "metric": "compile",
+ "first": {
+  "before": 5791846967,
+  "after": 5758071618,
+  "change_pct": -0.5831533393827669
+ },
+ "second": {
+  "before": 5790425351,
+  "after": 5757636726,
+  "change_pct": -0.5662558968027701,
+  "host": "AMD EPYC 7763 64-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/qjit",
+  "metric": "compile",
+  "before": {
+   "stack": "catalyst-0.16.0.dev99",
+   "runs": [
+    5790622475,
+    5791170451,
+    5790468432
+   ],
+   "net": 5790622475
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev100",
+   "runs": [
+    5757754520,
+    5757508244,
+    5758507192
+   ],
+   "net": 5757754520
+  },
+  "packages": [
+   "pennylane 0.46.0.dev100 ? 0.46.0.dev103",
+   "pennylane-catalyst 0.16.0.dev99 ? 0.16.0.dev100"
+  ],
+  "python_functions": [
+   [
+    "~:<method 'append' of 'list' objects>",
+    25729,
+    25777
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:__len__",
+    956,
+    980
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:_key_from_fd",
+    956,
+    980
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:get_map",
+    956,
+    980
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:select",
+    955,
+    979
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_check_timeout",
+    955,
+    979
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_remaining_time",
+    957,
+    981
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    32135,
+    32159
+   ],
+   [
+    "~:<built-in method posix.read>",
+    958,
+    982
+   ],
+   [
+    "~:<method 'poll' of 'select.poll' objects>",
+    955,
+    979
+   ],
+   [
+    "<frozen abc>:__subclasscheck__",
+    378,
+    381
+   ],
+   [
+    "~:<built-in method _abc._abc_subclasscheck>",
+    378,
+    381
+   ]
+  ],
+  "c_functions": [
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    174255845,
+    135043049
+   ],
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    61395906,
+    65551429
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    13463128,
+    15194015
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    5440156,
+    7148989
+   ],
+   [
+    "(anonymous namespace)::GreedyPatternRewriteDriver::addSingleOpToWorklist(mlir::Operation*)",
+    36366656,
+    38005609
+   ],
+   [
+    "_int_malloc",
+    130232095,
+    128714923
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    73903821,
+    75244105
+   ],
+   [
+    "std::_Rb_tree_insert_and_rebalance(bool, std::_Rb_tree_node_base*, std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)",
+    28603730,
+    27271857
+   ],
+   [
+    "std::_Rb_tree<std::tuple<llvm::User*, llvm::Value*, ActivityAnalyzer::UseActivity>, std::tuple<llvm::User*, llvm::Value*, ActivityAnalyzer::UseActivity>, std::_Identity<std::tuple<llvm::User*, llvm::V",
+    13964743,
+    13081513
+   ],
+   [
+    "ActivityAnalyzer::isValueInactiveFromUsers(TypeResults const&, llvm::Value*, ActivityAnalyzer::UseActivity, llvm::Instruction**)",
+    51675731,
+    50901580
+   ],
+   [
+    "unlink_chunk.isra.0",
+    6958704,
+    6424513
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::DictionaryAttrStorage, llvm::ArrayRef<mlir::NamedAttribute>&>(llvm::functi",
+    2653253,
+    2144927
+   ],
+   [
+    "__memcmp_avx2_movbe",
+    18150798,
+    18568456
+   ],
+   [
+    "llvm::SetVector<llvm::Value*, std::deque<llvm::Value*, std::allocator<llvm::Value*> >, llvm::DenseSet<llvm::Value*, llvm::DenseMapInfo<llvm::Value*, void> >, 0u>::insert(llvm::Value* const&) [clone .i",
+    2312913,
+    2703961
+   ],
+   [
+    "???",
+    675729412,
+    675379722
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 0,
+     "subject": "Register MCX decomposition rules to the MCX name (#10148)",
+     "pull_request": 10148,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10148"
+    },
+    {
+     "score": 0,
+     "subject": "Enable capture for assert_valid and decomposition rule tests (#10019)",
+     "pull_request": 10019,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10019"
+    },
+    {
+     "score": 0,
+     "subject": "Move COB unrolling to DecompositionRule (#10152)",
+     "pull_request": 10152,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10152"
+    },
+    {
+     "score": 0,
+     "subject": "Add scalable unary iterator decomposition to QROM (#10067)",
+     "pull_request": 10067,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10067"
+    },
+    {
+     "score": 0,
+     "subject": "Add 'work_wires' to 'FlipSign' (#10159)",
+     "pull_request": 10159,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10159"
+    },
+    {
+     "score": 0,
+     "subject": "Add qp.AliasSamplingTHC (#10146)",
+     "pull_request": 10146,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10146"
+    },
+    {
+     "score": 0,
+     "subject": "porting OneBodyWalkOperator to PL2 (#10153)",
+     "pull_request": 10153,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10153"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "fix: bump PL to 'dev103' (#3236)",
+     "pull_request": 3236,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3236"
+    },
+    {
+     "score": 0,
+     "subject": "Fix extract insert canonicalization (for sos) (#3240)",
+     "pull_request": 3240,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3240"
+    },
+    {
+     "score": 0,
+     "subject": "Support integer/boolean gate parameters (MultiX bitstring) in adjoint-lowering (#3242)",
+     "pull_request": 3242,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3242"
+    },
+    {
+     "score": 0,
+     "subject": "Ensure capture is enabled when collecting resources for lower-time rules (#3239)",
+     "pull_request": 3239,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3239"
+    },
+    {
+     "score": 0,
+     "subject": "Empty registers are captured by 'qubit_map' (#3245)",
+     "pull_request": 3245,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3245"
+    },
+    {
+     "score": 0,
+     "subject": "Surface the required/missing gates from the solver (#3246)",
+     "pull_request": 3246,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3246"
+    },
+    {
+     "score": 0,
+     "subject": "Skip decomposition rules that allocate work wires (#3243)",
+     "pull_request": 3243,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3243"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 7,
+   "pennylane-catalyst": 7
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives -4% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 5791778813
+  }
+ },
+ "problems": [],
+ "run": "49469877863",
+ "recorded_at": "2026-12-15T05:50:38+00:00"
+}

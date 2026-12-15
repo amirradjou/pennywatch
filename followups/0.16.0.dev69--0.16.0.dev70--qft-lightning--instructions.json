@@ -1,0 +1,444 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev69..catalyst-0.16.0.dev70/qft/lightning/instructions",
+ "name": "0.16.0.dev69--0.16.0.dev70--qft-lightning--instructions",
+ "before": "0.16.0.dev69",
+ "after": "0.16.0.dev70",
+ "cell": "qft/lightning",
+ "metric": "instructions",
+ "first": {
+  "before": 1673740557,
+  "after": 1722674391,
+  "change_pct": 2.9236212144914884
+ },
+ "second": {
+  "before": 1673636889,
+  "after": 1722640032,
+  "change_pct": 2.9279435295716647,
+  "host": "AMD EPYC 9V45 96-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "qft/lightning",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev69",
+   "runs": [
+    1673636771,
+    1673943491,
+    1673570385
+   ],
+   "net": 1673636771
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev70",
+   "runs": [
+    1722600477,
+    1722580127,
+    1722677402
+   ],
+   "net": 1722600477
+  },
+  "packages": [
+   "charset-normalizer 3.4.9 ? 3.5.0",
+   "pennylane 0.46.0.dev62 ? 0.46.0.dev68",
+   "pennylane-catalyst 0.16.0.dev69 ? 0.16.0.dev70"
+  ],
+  "python_functions": [
+   [
+    "~:<built-in method builtins.isinstance>",
+    27920,
+    36063
+   ],
+   [
+    "~:<built-in method builtins.id>",
+    231,
+    7179
+   ],
+   [
+    "pennylane/core/queuing.py:__hash__",
+    123,
+    3399
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    22187,
+    24689
+   ],
+   [
+    "pennylane/core/queuing.py:recording",
+    2062,
+    4014
+   ],
+   [
+    "pennylane/core/queuing.py:__init__",
+    59,
+    2003
+   ],
+   [
+    "pennylane/core/queuing.py:active_context",
+    59,
+    2003
+   ],
+   [
+    "pennylane/core/queuing.py:__eq__",
+    54,
+    1890
+   ],
+   [
+    "pennylane/core/queuing.py:append",
+    1414,
+    2750
+   ],
+   [
+    "pennylane/core/queuing.py:__setitem__",
+    41,
+    1373
+   ],
+   [
+    "pennylane/wires.py:__getitem__",
+    162,
+    1386
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:kind",
+    0,
+    876
+   ],
+   [
+    "~:<built-in method builtins.next>",
+    1468,
+    2216
+   ],
+   [
+    "pennylane/core/queuing.py:<genexpr>",
+    24,
+    748
+   ],
+   [
+    "pennylane/core/queuing.py:__contains__",
+    18,
+    630
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    1475215137,
+    1496375191
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    90879356,
+    105762071
+   ],
+   [
+    "__tls_get_addr",
+    26015055,
+    29794655
+   ],
+   [
+    "_PyType_Lookup",
+    9985398,
+    11840393
+   ],
+   [
+    "_PyObject_GC_New",
+    4052880,
+    4757526
+   ],
+   [
+    "PyObject_GC_Del",
+    4003340,
+    4669512
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    5820549,
+    6287485
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    2167436,
+    2534540
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    2008057,
+    2341492
+   ],
+   [
+    "_PyLong_New",
+    165650,
+    461250
+   ],
+   [
+    "PySys_Audit",
+    13604,
+    277628
+   ],
+   [
+    "_PyObject_GetMethod",
+    991455,
+    1230457
+   ],
+   [
+    "PyObject_GetAttr",
+    2907407,
+    3116895
+   ],
+   [
+    "__memset_avx2_unaligned_erms",
+    2728155,
+    2934226
+   ],
+   [
+    "PyObject_Vectorcall",
+    1455330,
+    1653928
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 5747,
+     "subject": "Migrate 'PauliRot' to use 'Operator2' as its base class (#9897)",
+     "pull_request": 9897,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9897"
+    },
+    {
+     "score": 5283,
+     "subject": "Remove everything related to qudits (#9867)",
+     "pull_request": 9867,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9867"
+    },
+    {
+     "score": 3538,
+     "subject": "Misc Operator2 compatibility updates (#9877)",
+     "pull_request": 9877,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9877"
+    },
+    {
+     "score": 3093,
+     "subject": "Fix op2 reconstruct (#9821)",
+     "pull_request": 9821,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9821"
+    },
+    {
+     "score": 3093,
+     "subject": "Add 'grad_recipe' and 'grad_method' to 'Operator2' (#9756)",
+     "pull_request": 9756,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9756"
+    },
+    {
+     "score": 3093,
+     "subject": "Add 'Operator2.__getattr__' to suppress Pylint 'no-member' errors (#9927)",
+     "pull_request": 9927,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9927"
+    },
+    {
+     "score": 3093,
+     "subject": "Allow AbstractWires to be understood as wire pytree leaves when hashing operator2  (#9920)",
+     "pull_request": 9920,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9920"
+    },
+    {
+     "score": 3093,
+     "subject": "Move fallback behaviour from Operator2.decomposition to Operator2.compute_decomposition (#9910)",
+     "pull_request": 9910,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9910"
+    },
+    {
+     "score": 3093,
+     "subject": "Always use  signature order as argname order in Operator2 (#9937)",
+     "pull_request": 9937,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9937"
+    },
+    {
+     "score": 2635,
+     "subject": "Port 'PauliZ', 'CZ', and 'CCZ' to Operator2 (#9858)",
+     "pull_request": 9858,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9858"
+    },
+    {
+     "score": 2222,
+     "subject": "Port MultiRZ to Operator2 (#9936)",
+     "pull_request": 9936,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9936"
+    },
+    {
+     "score": 736,
+     "subject": "Port 'QFT' to 'Operator2' (#9932)",
+     "pull_request": 9932,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9932"
+    },
+    {
+     "score": 445,
+     "subject": "Port remaining non-parametric ops (H, SWAP, etc) (#9784)",
+     "pull_request": 9784,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9784"
+    },
+    {
+     "score": 432,
+     "subject": "Port 'PauliY' and 'CY' to 'Operator2' (#9850)",
+     "pull_request": 9850,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9850"
+    },
+    {
+     "score": 432,
+     "subject": "Add PPM decompositions for 'CNOT', 'CZ', 'Hadamard' (#9865)",
+     "pull_request": 9865,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9865"
+    },
+    {
+     "score": 32,
+     "subject": "Sort resources str produced by decompositions (#9916)",
+     "pull_request": 9916,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9916"
+    },
+    {
+     "score": 15,
+     "subject": "feat: add '__subclasshook__' to 'StatePrepBase' for smoother migrations (#9976)",
+     "pull_request": 9976,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9976"
+    },
+    {
+     "score": 13,
+     "subject": "Control values of 'Controlled2' are traceable. (#9966)",
+     "pull_request": 9966,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9966"
+    },
+    {
+     "score": 0,
+     "subject": "fix(equal): Treat strict operator subclasses as unequal (#9749)",
+     "pull_request": 9749,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9749"
+    },
+    {
+     "score": 0,
+     "subject": "Remove pennylane.Configuration (#9879)",
+     "pull_request": 9879,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9879"
+    },
+    {
+     "score": 0,
+     "subject": "[Labs] Add optional phase layer to TCDQ qudit circuits (#9826)",
+     "pull_request": 9826,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9826"
+    },
+    {
+     "score": 0,
+     "subject": "Modularize and improve 'SemiAdder' decomposition (#9807)",
+     "pull_request": 9807,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9807"
+    },
+    {
+     "score": 0,
+     "subject": "Port BasisRotation to Operator2 (#9896)",
+     "pull_request": 9896,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9896"
+    },
+    {
+     "score": 0,
+     "subject": "Update test durations (#9861)",
+     "pull_request": 9861,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9861"
+    },
+    {
+     "score": 0,
+     "subject": "Improve 'assert_valid' for legacy ops wrapping nested Op2 (#9898)",
+     "pull_request": 9898,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9898"
+    },
+    {
+     "score": 0,
+     "subject": "Testing decomposition rules with capture (#9902)",
+     "pull_request": 9902,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9902"
+    },
+    {
+     "score": 0,
+     "subject": "[capture] fix: don't allow 'Operator2' to be returned in conditional branches (#9908)",
+     "pull_request": 9908,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9908"
+    },
+    {
+     "score": 0,
+     "subject": "'pow_rotation' and 'adjoint_rotation' support 'Operator2' (#9909)",
+     "pull_request": 9909,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9909"
+    },
+    {
+     "score": 0,
+     "subject": "feat: add 'pl2do' marker  (#9917)",
+     "pull_request": 9917,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9917"
+    },
+    {
+     "score": 0,
+     "subject": "Add CodeQL Workflow (#9922)",
+     "pull_request": 9922,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9922"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Fix/op2 as observable (#3075)",
+     "pull_request": 3075,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3075"
+    },
+    {
+     "score": 0,
+     "subject": "[MLIR] Add quantum.ctrl region op and ctrl-lowering pass (#3089)",
+     "pull_request": 3089,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3089"
+    },
+    {
+     "score": 0,
+     "subject": "[MLIR] Add nested adjoint/ctrl support to quantum.ctrl and quantum.adjoint regions (#3090)",
+     "pull_request": 3090,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3090"
+    },
+    {
+     "score": 0,
+     "subject": "[MLIR] Support control flow ops in the ctrl-lowering pass (#3096)",
+     "pull_request": 3096,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3096"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 48,
+   "pennylane-catalyst": 4
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "868e2f06ad7b4a208446e204affe11a71ca687eb",
+     "before": 1687019673,
+     "after": 1720933348,
+     "pull_request": 9932,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9932",
+     "subject": "Port 'QFT' to 'Operator2' (#9932)"
+    },
+    {
+     "commit": "45622b173b686ee0ea37915f4cc7bf4291af2e6f",
+     "before": 1674806248,
+     "after": 1686088971,
+     "pull_request": 9784,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9784",
+     "subject": "Port remaining non-parametric ops (H, SWAP, etc) (#9784)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 11,
+   "stopped": false,
+   "pennylane_alone": 1723952000,
+   "pennylane_share": 1.0276025470784422
+  }
+ },
+ "problems": [],
+ "run": "49469877863",
+ "recorded_at": "2026-12-15T05:50:38+00:00"
+}
