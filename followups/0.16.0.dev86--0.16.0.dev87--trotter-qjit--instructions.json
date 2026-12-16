@@ -1,0 +1,287 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev86..catalyst-0.16.0.dev87/trotter/qjit/instructions",
+ "name": "0.16.0.dev86--0.16.0.dev87--trotter-qjit--instructions",
+ "before": "0.16.0.dev86",
+ "after": "0.16.0.dev87",
+ "cell": "trotter/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 8364188324,
+  "after": 8149822384,
+  "change_pct": -2.562901882360821
+ },
+ "second": {
+  "before": 8378518145,
+  "after": 8160771910,
+  "change_pct": -2.5988633220296022,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "trotter/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev86",
+   "runs": [
+    8374004588,
+    8378422192,
+    8380190413
+   ],
+   "net": 8378422192
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev87",
+   "runs": [
+    8150015951,
+    8164630970,
+    8161075215
+   ],
+   "net": 8161075215
+  },
+  "packages": [
+   "pennylane 0.46.0.dev86 ? 0.46.0.dev88",
+   "pennylane-catalyst 0.16.0.dev86 ? 0.16.0.dev87"
+  ],
+  "python_functions": [
+   [
+    "~:<built-in method builtins.isinstance>",
+    488380,
+    461184
+   ],
+   [
+    "pennylane/core/operator/meta.py:<genexpr>",
+    24028,
+    0
+   ],
+   [
+    "pennylane/pytrees/pytrees.py:flatten",
+    25206,
+    4838
+   ],
+   [
+    "~:<method 'get' of 'dict' objects>",
+    79206,
+    58838
+   ],
+   [
+    "pennylane/core/operator/meta.py:_contains_abstract_type",
+    12782,
+    0
+   ],
+   [
+    "~:<built-in method builtins.any>",
+    24560,
+    13314
+   ],
+   [
+    "~:<method 'append' of 'list' objects>",
+    89536,
+    81950
+   ],
+   [
+    "pennylane/wires.py:_flatten",
+    6824,
+    54
+   ],
+   [
+    "~:<built-in method builtins.setattr>",
+    63125,
+    61203
+   ],
+   [
+    "<frozen abc>:__subclasscheck__",
+    917,
+    923
+   ],
+   [
+    "~:<built-in method _abc._abc_subclasscheck>",
+    917,
+    923
+   ],
+   [
+    "~:<built-in method builtins.issubclass>",
+    14848,
+    14844
+   ],
+   [
+    "pennylane/core/operator/base.py:__subclasshook__",
+    219,
+    216
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    3243435234,
+    3139007915
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    1937573095,
+    1873453928
+   ],
+   [
+    "__tls_get_addr",
+    528199373,
+    509367285
+   ],
+   [
+    "_PyType_Lookup",
+    220410014,
+    210050093
+   ],
+   [
+    "_PyObject_GenericSetAttrWithDict",
+    35973896,
+    32301926
+   ],
+   [
+    "_PyObject_GC_New",
+    85638518,
+    83372948
+   ],
+   [
+    "PyObject_GC_Del",
+    87613263,
+    85393657
+   ],
+   [
+    "PyList_New",
+    23287366,
+    21120076
+   ],
+   [
+    "PyFunction_NewWithQualName",
+    18519714,
+    16686616
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    43848671,
+    42197401
+   ],
+   [
+    "_PyObject_LookupAttr",
+    18504079,
+    17117083
+   ],
+   [
+    "PyArg_UnpackTuple",
+    6747295,
+    5427145
+   ],
+   [
+    "PyObject_GetAttr",
+    57350621,
+    56156953
+   ],
+   [
+    "PyObject_GetIter",
+    20776428,
+    19809416
+   ],
+   [
+    "_PyObject_GetMethod",
+    20064467,
+    19132331
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 43580,
+     "subject": "'Operator2' supports partially abstract instantiation (#9788)",
+     "pull_request": 9788,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9788"
+    },
+    {
+     "score": 0,
+     "subject": "Raise an error when converting an abstract array to concrete array (#10083)",
+     "pull_request": 10083,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10083"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate OutSquare and SignedOutSquare to Operator2 (#10052)",
+     "pull_request": 10052,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10052"
+    },
+    {
+     "score": 0,
+     "subject": "Add efficient decomposition rule for controlled IsingZZ (#10059)",
+     "pull_request": 10059,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10059"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate Incrementer to Operator2 (#10062)",
+     "pull_request": 10062,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10062"
+    },
+    {
+     "score": 0,
+     "subject": "Fix capture of OutMultiplier decomp with qft (#10085)",
+     "pull_request": 10085,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10085"
+    },
+    {
+     "score": 0,
+     "subject": "Port CompositeOp to Operator2 (#10027)",
+     "pull_request": 10027,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10027"
+    },
+    {
+     "score": 0,
+     "subject": "Keep static/compilable args concrete through the adjoint decomposition rule (#10069)",
+     "pull_request": 10069,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10069"
+    },
+    {
+     "score": 0,
+     "subject": "Update documentation (#10091)",
+     "pull_request": 10091,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10091"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Categorize 'DecompRuleWarnings' (#3165)",
+     "pull_request": 3165,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3165"
+    },
+    {
+     "score": 0,
+     "subject": "Bump PL to 0.46.0-dev88 (#3164)",
+     "pull_request": 3164,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3164"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 9,
+   "pennylane-catalyst": 2
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "f439040701fc960c763dbedbba65acf360efe4dc",
+     "before": 8361186036,
+     "after": 8162832308,
+     "pull_request": 9788,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9788",
+     "subject": "'Operator2' supports partially abstract instantiation (#9788)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 4,
+   "stopped": false,
+   "pennylane_alone": 8162933438,
+   "pennylane_share": 0.9914504308932717
+  }
+ },
+ "problems": [],
+ "run": "49712843716",
+ "recorded_at": "2026-12-16T04:25:59+00:00"
+}
