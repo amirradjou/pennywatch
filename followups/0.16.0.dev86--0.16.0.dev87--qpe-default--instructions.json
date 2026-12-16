@@ -1,0 +1,297 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev86..catalyst-0.16.0.dev87/qpe/default/instructions",
+ "name": "0.16.0.dev86--0.16.0.dev87--qpe-default--instructions",
+ "before": "0.16.0.dev86",
+ "after": "0.16.0.dev87",
+ "cell": "qpe/default",
+ "metric": "instructions",
+ "first": {
+  "before": 2902824465,
+  "after": 2875383916,
+  "change_pct": -0.9453051443811639
+ },
+ "second": {
+  "before": 2902798401,
+  "after": 2875514479,
+  "change_pct": -0.9399179078574944,
+  "host": "AMD EPYC 9V74 80-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "qpe/default",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev86",
+   "runs": [
+    2902939478,
+    2902665204,
+    2902833850
+   ],
+   "net": 2902833850
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev87",
+   "runs": [
+    2875704328,
+    2875502481,
+    2875437998
+   ],
+   "net": 2875502481
+  },
+  "packages": [
+   "pennylane 0.46.0.dev86 ? 0.46.0.dev88",
+   "pennylane-catalyst 0.16.0.dev86 ? 0.16.0.dev87"
+  ],
+  "python_functions": [
+   [
+    "pennylane/pytrees/pytrees.py:flatten",
+    3151,
+    284
+   ],
+   [
+    "~:<method 'get' of 'dict' objects>",
+    4406,
+    1539
+   ],
+   [
+    "~:<method 'append' of 'list' objects>",
+    5390,
+    3083
+   ],
+   [
+    "<string>:__init__",
+    2050,
+    12
+   ],
+   [
+    "pennylane/pytrees/pytrees.py:flatten_list",
+    1130,
+    0
+   ],
+   [
+    "~:<built-in method builtins.isinstance>",
+    21831,
+    20866
+   ],
+   [
+    "pennylane/core/operator/meta.py:<genexpr>",
+    888,
+    0
+   ],
+   [
+    "autoray/autoray.py:infer_backend",
+    3626,
+    4242
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    13121,
+    13737
+   ],
+   [
+    "pennylane/core/operator/meta.py:_contains_abstract_type",
+    560,
+    0
+   ],
+   [
+    "pennylane/core/operator/operator2.py:<genexpr>",
+    1784,
+    1265
+   ],
+   [
+    "pennylane/math/interface_utils.py:_get_interface_of_single_tensor",
+    5106,
+    5568
+   ],
+   [
+    "pennylane/math/interface_utils.py:get_interface",
+    4574,
+    5036
+   ],
+   [
+    "pennylane/wires.py:<genexpr>",
+    5738,
+    5276
+   ],
+   [
+    "~:<method 'split' of 'str' objects>",
+    5289,
+    5751
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    214487405,
+    203145676
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    86508145,
+    78864733
+   ],
+   [
+    "__tls_get_addr",
+    26804074,
+    24228336
+   ],
+   [
+    "_PyType_Lookup",
+    11044601,
+    9756106
+   ],
+   [
+    "_PyObject_GenericSetAttrWithDict",
+    1676655,
+    892953
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    2494868,
+    2074898
+   ],
+   [
+    "PyArg_UnpackTuple",
+    611953,
+    219548
+   ],
+   [
+    "PyList_New",
+    1243370,
+    957370
+   ],
+   [
+    "PyObject_GC_Del",
+    3176049,
+    2897452
+   ],
+   [
+    "_PyObject_GetMethod",
+    910732,
+    632372
+   ],
+   [
+    "_PyObject_GC_New",
+    3238596,
+    2969028
+   ],
+   [
+    "PyObject_Vectorcall",
+    1793656,
+    1555912
+   ],
+   [
+    "PyObject_GetAttr",
+    2720624,
+    2510316
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    2066766,
+    1897790
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    6321836,
+    6171506
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 4956,
+     "subject": "'Operator2' supports partially abstract instantiation (#9788)",
+     "pull_request": 9788,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9788"
+    },
+    {
+     "score": 972,
+     "subject": "Port CompositeOp to Operator2 (#10027)",
+     "pull_request": 10027,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10027"
+    },
+    {
+     "score": 154,
+     "subject": "Keep static/compilable args concrete through the adjoint decomposition rule (#10069)",
+     "pull_request": 10069,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10069"
+    },
+    {
+     "score": 0,
+     "subject": "Raise an error when converting an abstract array to concrete array (#10083)",
+     "pull_request": 10083,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10083"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate OutSquare and SignedOutSquare to Operator2 (#10052)",
+     "pull_request": 10052,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10052"
+    },
+    {
+     "score": 0,
+     "subject": "Add efficient decomposition rule for controlled IsingZZ (#10059)",
+     "pull_request": 10059,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10059"
+    },
+    {
+     "score": 0,
+     "subject": "Migrate Incrementer to Operator2 (#10062)",
+     "pull_request": 10062,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10062"
+    },
+    {
+     "score": 0,
+     "subject": "Fix capture of OutMultiplier decomp with qft (#10085)",
+     "pull_request": 10085,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10085"
+    },
+    {
+     "score": 0,
+     "subject": "Update documentation (#10091)",
+     "pull_request": 10091,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10091"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Categorize 'DecompRuleWarnings' (#3165)",
+     "pull_request": 3165,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3165"
+    },
+    {
+     "score": 0,
+     "subject": "Bump PL to 0.46.0-dev88 (#3164)",
+     "pull_request": 3164,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3164"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 9,
+   "pennylane-catalyst": 2
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "f439040701fc960c763dbedbba65acf360efe4dc",
+     "before": 2904425271,
+     "after": 2876426832,
+     "pull_request": 9788,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9788",
+     "subject": "'Operator2' supports partially abstract instantiation (#9788)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 4,
+   "stopped": false,
+   "pennylane_alone": 2876337017,
+   "pennylane_share": 0.969466000770031
+  }
+ },
+ "problems": [],
+ "run": "49878695501",
+ "recorded_at": "2026-12-16T19:36:02+00:00"
+}
