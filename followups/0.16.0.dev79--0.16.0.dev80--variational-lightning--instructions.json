@@ -1,0 +1,280 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev79..catalyst-0.16.0.dev80/variational/lightning/instructions",
+ "name": "0.16.0.dev79--0.16.0.dev80--variational-lightning--instructions",
+ "before": "0.16.0.dev79",
+ "after": "0.16.0.dev80",
+ "cell": "variational/lightning",
+ "metric": "instructions",
+ "first": {
+  "before": 1907352306,
+  "after": 1951869465,
+  "change_pct": 2.3339767309878408
+ },
+ "second": {
+  "before": 1907553739,
+  "after": 1952035023,
+  "change_pct": 2.3318495878034082,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/lightning",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev79",
+   "runs": [
+    1907553864,
+    1907721672,
+    1907347469
+   ],
+   "net": 1907553864
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev80",
+   "runs": [
+    1952019200,
+    1952090503,
+    1951992128
+   ],
+   "net": 1952019200
+  },
+  "packages": [
+   "pennylane 0.46.0.dev79 ? 0.46.0.dev80",
+   "pennylane-catalyst 0.16.0.dev79 ? 0.16.0.dev80",
+   "scipy 1.18.0 ? 1.18.1"
+  ],
+  "python_functions": [
+   [
+    "pennylane/core/operator/operator2.py:<genexpr>",
+    3486,
+    5934
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    9200,
+    11202
+   ],
+   [
+    "~:<built-in method builtins.isinstance>",
+    18036,
+    19979
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:kind",
+    3033,
+    4761
+   ],
+   [
+    "pennylane/core/operator/operator2.py:arguments",
+    1578,
+    3018
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:name",
+    2046,
+    3198
+   ],
+   [
+    "~:<built-in method builtins.next>",
+    1985,
+    3137
+   ],
+   [
+    "pennylane/core/operator/base.py:data",
+    1080,
+    0
+   ],
+   [
+    "pennylane/core/operator/operator2.py:data",
+    1982,
+    3062
+   ],
+   [
+    "pennylane/typing.py:__len__",
+    0,
+    852
+   ],
+   [
+    "~:<method 'append' of 'list' objects>",
+    4425,
+    5208
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:parameters",
+    1333,
+    1909
+   ],
+   [
+    "pennylane/core/operator/base.py:<genexpr>",
+    576,
+    0
+   ],
+   [
+    "pennylane/wires.py:<genexpr>",
+    2840,
+    3416
+   ],
+   [
+    "~:<built-in method builtins.iter>",
+    1302,
+    1878
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    1663761436,
+    1682172125
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    72896320,
+    84393931
+   ],
+   [
+    "__tls_get_addr",
+    22499235,
+    25906034
+   ],
+   [
+    "_PyType_Lookup",
+    8673648,
+    10993266
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    4929162,
+    6145002
+   ],
+   [
+    "PyObject_GC_Del",
+    3239466,
+    3830933
+   ],
+   [
+    "_PyObject_GC_New",
+    3632618,
+    4198916
+   ],
+   [
+    "PyObject_GetAttr",
+    2254025,
+    2730841
+   ],
+   [
+    "_PyObject_MakeTpCall",
+    1210726,
+    1485210
+   ],
+   [
+    "PyObject_RichCompare",
+    1805549,
+    2070664
+   ],
+   [
+    "_PyObject_GenericSetAttrWithDict",
+    653542,
+    915749
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    1524687,
+    1773263
+   ],
+   [
+    "PyFunction_NewWithQualName",
+    1572762,
+    1819650
+   ],
+   [
+    "_PyObject_GC_NewVar",
+    1044752,
+    1244006
+   ],
+   [
+    "PyObject_GetIter",
+    858529,
+    1052603
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 8988,
+     "subject": "fix: privatize 'num_wires' on 'AbstractWires' class (#10032)",
+     "pull_request": 10032,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10032"
+    },
+    {
+     "score": 7128,
+     "subject": "Port RY and CRY to Operator2 (#9998)",
+     "pull_request": 9998,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9998"
+    },
+    {
+     "score": 0,
+     "subject": "'Rot' resource function has full signature of positional arguments (#10039)",
+     "pull_request": 10039,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10039"
+    },
+    {
+     "score": 0,
+     "subject": "fix incorrectly resolved merge conflicts between RY and RX migration (#10041)",
+     "pull_request": 10041,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10041"
+    },
+    {
+     "score": 0,
+     "subject": "fix: triton decoder name clash (#10040)",
+     "pull_request": 10040,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10040"
+    },
+    {
+     "score": 0,
+     "subject": "Port QubitUnitary to Operator2 (#9990)",
+     "pull_request": 9990,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9990"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Fix LLL 20260821 (#3145)",
+     "pull_request": 3145,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3145"
+    },
+    {
+     "score": 0,
+     "subject": "Name a dispatched controller's device runtime by filename (#3146)",
+     "pull_request": 3146,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3146"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 6,
+   "pennylane-catalyst": 2
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "432ff400fd4116974e63d7e676e8b3c650546f8d",
+     "before": 1907553864,
+     "after": 1950724912,
+     "pull_request": 9998,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9998",
+     "subject": "Port RY and CRY to Operator2 (#9998)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 2,
+   "stopped": false,
+   "pennylane_alone": 1952097996,
+   "pennylane_share": 1.0017720770174772
+  }
+ },
+ "problems": [],
+ "run": "50084754003",
+ "recorded_at": "2026-12-17T15:52:06+00:00"
+}
