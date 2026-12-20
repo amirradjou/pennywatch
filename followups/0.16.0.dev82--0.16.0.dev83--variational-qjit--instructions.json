@@ -1,0 +1,332 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev82..catalyst-0.16.0.dev83/variational/qjit/instructions",
+ "name": "0.16.0.dev82--0.16.0.dev83--variational-qjit--instructions",
+ "before": "0.16.0.dev82",
+ "after": "0.16.0.dev83",
+ "cell": "variational/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 7722271198,
+  "after": 7681186811,
+  "change_pct": -0.532024658893623
+ },
+ "second": {
+  "before": 7710463394,
+  "after": 7671077921,
+  "change_pct": -0.5108055247450929,
+  "host": "Intel(R) Xeon(R) 6975P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "variational/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev82",
+   "runs": [
+    7710525977,
+    7710258302,
+    7710546939
+   ],
+   "net": 7710525977
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev83",
+   "runs": [
+    7672356916,
+    7670783894,
+    7669361686
+   ],
+   "net": 7670783894
+  },
+  "packages": [
+   "pennylane 0.46.0.dev80 ? 0.46.0.dev84",
+   "pennylane-catalyst 0.16.0.dev82 ? 0.16.0.dev83"
+  ],
+  "python_functions": [
+   [
+    "~:<built-in method builtins.isinstance>",
+    124818,
+    128438
+   ],
+   [
+    "pennylane/wires.py:__new__",
+    0,
+    1674
+   ],
+   [
+    "~:<built-in method __new__ of type object at 0x>",
+    3102,
+    4776
+   ],
+   [
+    "pennylane/typing.py:shape_fixed",
+    0,
+    284
+   ],
+   [
+    "~:<method 'append' of 'list' objects>",
+    30071,
+    30193
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:__len__",
+    428,
+    489
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:_key_from_fd",
+    428,
+    489
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:get_map",
+    428,
+    489
+   ],
+   [
+    "/usr/local/lib/python3.12/selectors.py:select",
+    427,
+    488
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_check_timeout",
+    427,
+    488
+   ],
+   [
+    "/usr/local/lib/python3.12/subprocess.py:_remaining_time",
+    429,
+    490
+   ],
+   [
+    "~:<built-in method builtins.len>",
+    40765,
+    40826
+   ],
+   [
+    "~:<built-in method posix.read>",
+    430,
+    491
+   ],
+   [
+    "~:<method 'poll' of 'select.poll' objects>",
+    427,
+    488
+   ],
+   [
+    "<frozen abc>:__subclasscheck__",
+    350,
+    353
+   ]
+  ],
+  "c_functions": [
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    169904647,
+    134167243
+   ],
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    70758901,
+    63857423
+   ],
+   [
+    "???",
+    850101791,
+    855263798
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    16499168,
+    14914107
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    420873562,
+    422455355
+   ],
+   [
+    "__tls_get_addr",
+    119620627,
+    120159902
+   ],
+   [
+    "__memcmp_avx2_movbe",
+    19125628,
+    18593328
+   ],
+   [
+    "_PyType_Lookup",
+    33088412,
+    33580259
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    4896169,
+    5313893
+   ],
+   [
+    "ActivityAnalyzer::isValueInactiveFromUsers(TypeResults const&, llvm::Value*, ActivityAnalyzer::UseActivity, llvm::Instruction**)",
+    51575162,
+    51162017
+   ],
+   [
+    "(anonymous namespace)::ConversionValueMapping::lookup(llvm::SmallVector<mlir::Value, 1u> const&) const",
+    6374084,
+    5969244
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    72344577,
+    71970176
+   ],
+   [
+    "mlir::PatternApplicator::matchAndRewrite(mlir::Operation*, mlir::PatternRewriter&, llvm::function_ref<bool (mlir::Pattern const&)>, llvm::function_ref<void (mlir::Pattern const&)>, llvm::function_ref<",
+    21566811,
+    21906637
+   ],
+   [
+    "mlir::detail::ConversionPatternRewriterImpl::wasOpReplaced(mlir::Operation*) const",
+    6947706,
+    6617508
+   ],
+   [
+    "_int_malloc",
+    128908290,
+    128589536
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 1958,
+     "subject": "Improved interface parity between AbstractWires and Wires (#10056)",
+     "pull_request": 10056,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10056"
+    },
+    {
+     "score": 0,
+     "subject": "unbias MMD grad (#10025)",
+     "pull_request": 10025,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10025"
+    },
+    {
+     "score": 0,
+     "subject": "Make 'None' a pytree (#10045)",
+     "pull_request": 10045,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10045"
+    },
+    {
+     "score": 0,
+     "subject": "Fix triton requiring device to have GPU even for x-compiling (#10046)",
+     "pull_request": 10046,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10046"
+    },
+    {
+     "score": 0,
+     "subject": "MultiX template implementation (#10033)",
+     "pull_request": 10033,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10033"
+    },
+    {
+     "score": 0,
+     "subject": "Update test durations (#10050)",
+     "pull_request": 10050,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10050"
+    },
+    {
+     "score": 0,
+     "subject": "Remove plxpr decompsition (#9915)",
+     "pull_request": 9915,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9915"
+    },
+    {
+     "score": 0,
+     "subject": "Port labs.templates.trotter_fragmented to new Operator2 TrotterCDF and TrotterCGF templates (#10015)",
+     "pull_request": 10015,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10015"
+    },
+    {
+     "score": 0,
+     "subject": "chore: remove unnecessary 'BasisState._primitive'  (#10042)",
+     "pull_request": 10042,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10042"
+    },
+    {
+     "score": 0,
+     "subject": "Improve 'assert_valid' for capture (#10058)",
+     "pull_request": 10058,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10058"
+    },
+    {
+     "score": 0,
+     "subject": "feat: update 'assert_valid' tests for 'BasisState' and 'MultiX' (#10073)",
+     "pull_request": 10073,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10073"
+    },
+    {
+     "score": 0,
+     "subject": "Add CDF and CGF as numeric Hamiltonian data (#10048)",
+     "pull_request": 10048,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10048"
+    },
+    {
+     "score": 0,
+     "subject": "Make 'SemiAdder' decomposition compatible with capture. (#10068)",
+     "pull_request": 10068,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10068"
+    },
+    {
+     "score": 0,
+     "subject": "Improve specs JSON parser to handle intermediate float values (#10044)",
+     "pull_request": 10044,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10044"
+    },
+    {
+     "score": 0,
+     "subject": "fix OutMultiplier jit issue (#10057)",
+     "pull_request": 10057,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10057"
+    },
+    {
+     "score": 0,
+     "subject": "Make 'controlled_two_qubit_unitary_rule' capture compatible (#10072)",
+     "pull_request": 10072,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10072"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "[CI] Migrate lit configs to lit's internal shell (#3153)",
+     "pull_request": 3153,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3153"
+    },
+    {
+     "score": 0,
+     "subject": "Remove global phases (#3143)",
+     "pull_request": 3143,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3143"
+    },
+    {
+     "score": 0,
+     "subject": "Concretize resource counts for resolvable nested loops (#3140)",
+     "pull_request": 3140,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3140"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 16,
+   "pennylane-catalyst": 3
+  },
+  "bisect": {
+   "verdict": "PennyLane alone gives -22% of the step, so the cause is elsewhere: another package or the third-party ones.",
+   "pennylane_alone": 7719194564
+  }
+ },
+ "problems": [],
+ "run": "50638513457",
+ "recorded_at": "2026-12-20T15:08:09+00:00"
+}
