@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev81..catalyst-0.16.0.dev82/grover/qjit/compile",
+ "name": "0.16.0.dev81--0.16.0.dev82--grover-qjit--compile",
+ "before": "0.16.0.dev81",
+ "after": "0.16.0.dev82",
+ "cell": "grover/qjit",
+ "metric": "compile",
+ "first": {
+  "before": 3416594617,
+  "after": 3397957865,
+  "change_pct": -0.5454774150631989
+ },
+ "second": {
+  "before": 3417397879,
+  "after": 3398218118,
+  "change_pct": -0.5612387459435185,
+  "host": "Intel(R) Xeon(R) 6973P-C"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "grover/qjit",
+  "metric": "compile",
+  "before": {
+   "stack": "catalyst-0.16.0.dev81",
+   "runs": [
+    3417363706,
+    3417756152,
+    3416164203
+   ],
+   "net": 3417363706
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev82",
+   "runs": [
+    3398680830,
+    3398305804,
+    3398074654
+   ],
+   "net": 3398305804
+  },
+  "packages": [
+   "pennylane-catalyst 0.16.0.dev81 ? 0.16.0.dev82"
+  ],
+  "python_functions": [],
+  "c_functions": [
+   [
+    "mlir::StorageUniquer::getParametricStorageTypeImpl(mlir::TypeID, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStorage",
+    33455388,
+    22212460
+   ],
+   [
+    "mlir::StorageUniquer::isParametricStorageInitialized(mlir::TypeID)",
+    13255487,
+    8750481
+   ],
+   [
+    "(anonymous namespace)::ParametricStorageUniquer::getOrCreate(bool, unsigned int, llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>, llvm::function_ref<mlir::StorageUniquer::BaseStora",
+    24275444,
+    22451194
+   ],
+   [
+    "mlir::Dialect::handleUseOfUndefinedPromisedInterface(mlir::TypeID, mlir::TypeID, llvm::StringRef)",
+    19744606,
+    18769473
+   ],
+   [
+    "bool llvm::function_ref<bool (mlir::StorageUniquer::BaseStorage const*)>::callback_fn<mlir::StorageUniquer::get<mlir::detail::StringAttrStorage, llvm::StringRef, mlir::NoneType>(llvm::function_ref<voi",
+    4716600,
+    3996409
+   ],
+   [
+    "mlir::detail::AttributeUniquer::initializeAttributeStorage(mlir::AttributeStorage*, mlir::MLIRContext*, mlir::TypeID)",
+    993943,
+    407146
+   ],
+   [
+    "AddNodeIDNode(llvm::FoldingSetNodeID&, llvm::SDNode const*)",
+    7380035,
+    7736066
+   ],
+   [
+    "???",
+    1109393328,
+    1109626578
+   ],
+   [
+    "mlir::StorageUniquer::getSingletonImpl(mlir::TypeID)",
+    360566,
+    515999
+   ],
+   [
+    "mlir::detail::ConversionPatternRewriterImpl::wasOpReplaced(mlir::Operation*) const",
+    1305234,
+    1457169
+   ],
+   [
+    "mlir::RegisteredOperationName::insert(std::unique_ptr<mlir::OperationName::Impl, std::default_delete<mlir::OperationName::Impl> >, llvm::ArrayRef<llvm::StringRef>)",
+    3516913,
+    3651153
+   ],
+   [
+    "_int_malloc",
+    14505289,
+    14373552
+   ],
+   [
+    "__memcmp_avx2_movbe",
+    12183124,
+    12052719
+   ],
+   [
+    "mlir::StorageUniquer::isSingletonStorageInitialized(mlir::TypeID)",
+    173017,
+    302960
+   ],
+   [
+    "AddNodeIDCustom(llvm::FoldingSetNodeID&, llvm::SDNode const*)",
+    2105561,
+    2233710
+   ]
+  ],
+  "candidates": {
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "[Compiler] Support Adjoint rules in the decomposition system (#3115)",
+     "pull_request": 3115,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3115"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane-catalyst": 1
+  },
+  "bisect": null
+ },
+ "problems": [],
+ "run": "50863684766",
+ "recorded_at": "2026-12-21T18:21:43+00:00"
+}
