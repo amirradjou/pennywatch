@@ -1,0 +1,280 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev79..catalyst-0.16.0.dev80/trotter/qjit/instructions",
+ "name": "0.16.0.dev79--0.16.0.dev80--trotter-qjit--instructions",
+ "before": "0.16.0.dev79",
+ "after": "0.16.0.dev80",
+ "cell": "trotter/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 8060779975,
+  "after": 8133605034,
+  "change_pct": 0.9034492843851627
+ },
+ "second": {
+  "before": 8059248489,
+  "after": 8136447405,
+  "change_pct": 0.9578922415082267,
+  "host": "AMD EPYC 9V74 80-Core Processor"
+ },
+ "confirmed": true,
+ "explanation": {
+  "cell": "trotter/qjit",
+  "metric": "instructions",
+  "before": {
+   "stack": "catalyst-0.16.0.dev79",
+   "runs": [
+    8053828398,
+    8060299289,
+    8075454993
+   ],
+   "net": 8060299289
+  },
+  "after": {
+   "stack": "catalyst-0.16.0.dev80",
+   "runs": [
+    8133602923,
+    8136447329,
+    8137500344
+   ],
+   "net": 8136447329
+  },
+  "packages": [
+   "pennylane 0.46.0.dev79 ? 0.46.0.dev80",
+   "pennylane-catalyst 0.16.0.dev79 ? 0.16.0.dev80",
+   "scipy 1.18.0 ? 1.18.1"
+  ],
+  "python_functions": [
+   [
+    "~:<built-in method builtins.len>",
+    329293,
+    352937
+   ],
+   [
+    "pennylane/typing.py:__len__",
+    0,
+    22492
+   ],
+   [
+    "~:<built-in method builtins.isinstance>",
+    377142,
+    379014
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:kind",
+    85368,
+    86808
+   ],
+   [
+    "~:<built-in method builtins.next>",
+    83139,
+    84579
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:name",
+    49976,
+    51128
+   ],
+   [
+    "~:<method 'append' of 'list' objects>",
+    88636,
+    89500
+   ],
+   [
+    "/usr/local/lib/python3.12/inspect.py:parameters",
+    44413,
+    44989
+   ],
+   [
+    "pennylane/wires.py:<genexpr>",
+    97286,
+    97862
+   ],
+   [
+    "~:<built-in method builtins.issubclass>",
+    14272,
+    14848
+   ],
+   [
+    "~:<built-in method builtins.iter>",
+    63730,
+    64306
+   ],
+   [
+    "~:<method 'split' of 'str' objects>",
+    122905,
+    123481
+   ],
+   [
+    "pennylane/core/operator/meta.py:<genexpr>",
+    23596,
+    24028
+   ],
+   [
+    "pennylane/pytrees/pytrees.py:flatten",
+    24720,
+    25152
+   ],
+   [
+    "~:<method 'get' of 'dict' objects>",
+    78720,
+    79152
+   ]
+  ],
+  "c_functions": [
+   [
+    "???",
+    3063782060,
+    3102603646
+   ],
+   [
+    "_PyEval_EvalFrameDefault",
+    1864436421,
+    1886016344
+   ],
+   [
+    "__tls_get_addr",
+    506212364,
+    511669706
+   ],
+   [
+    "_PyType_Lookup",
+    207020580,
+    209664526
+   ],
+   [
+    "_PyObject_GC_New",
+    84623804,
+    85629878
+   ],
+   [
+    "PyObject_GC_Del",
+    86773145,
+    87605884
+   ],
+   [
+    "_PyNumber_Index",
+    2298573,
+    3110877
+   ],
+   [
+    "_PyObject_GenericGetAttrWithDict",
+    125062133,
+    125795348
+   ],
+   [
+    "PyNumber_AsSsize_t",
+    2373739,
+    3093483
+   ],
+   [
+    "PyList_New",
+    22618986,
+    23282386
+   ],
+   [
+    "_Py_CheckFunctionResult",
+    44737699,
+    45296211
+   ],
+   [
+    "PyLong_FromSsize_t",
+    8236975,
+    8760311
+   ],
+   [
+    "PyLong_AsSsize_t",
+    4249838,
+    4699678
+   ],
+   [
+    "PyObject_GetIter",
+    20386532,
+    20774358
+   ],
+   [
+    "__memset_avx2_unaligned_erms",
+    32828689,
+    33206974
+   ]
+  ],
+  "candidates": {
+   "pennylane": [
+    {
+     "score": 24656,
+     "subject": "fix: privatize 'num_wires' on 'AbstractWires' class (#10032)",
+     "pull_request": 10032,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10032"
+    },
+    {
+     "score": 1156,
+     "subject": "Port RY and CRY to Operator2 (#9998)",
+     "pull_request": 9998,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9998"
+    },
+    {
+     "score": 0,
+     "subject": "'Rot' resource function has full signature of positional arguments (#10039)",
+     "pull_request": 10039,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10039"
+    },
+    {
+     "score": 0,
+     "subject": "fix incorrectly resolved merge conflicts between RY and RX migration (#10041)",
+     "pull_request": 10041,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10041"
+    },
+    {
+     "score": 0,
+     "subject": "fix: triton decoder name clash (#10040)",
+     "pull_request": 10040,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10040"
+    },
+    {
+     "score": 0,
+     "subject": "Port QubitUnitary to Operator2 (#9990)",
+     "pull_request": 9990,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/9990"
+    }
+   ],
+   "pennylane-catalyst": [
+    {
+     "score": 0,
+     "subject": "Fix LLL 20260821 (#3145)",
+     "pull_request": 3145,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3145"
+    },
+    {
+     "score": 0,
+     "subject": "Name a dispatched controller's device runtime by filename (#3146)",
+     "pull_request": 3146,
+     "url": "https://github.com/PennyLaneAI/catalyst/pull/3146"
+    }
+   ]
+  },
+  "candidate_counts": {
+   "pennylane": 6,
+   "pennylane-catalyst": 2
+  },
+  "bisect": {
+   "culprits": [
+    {
+     "commit": "0b5b7e4f0a7567901acd958149ad3b2a6f05eb17",
+     "before": 8089633523,
+     "after": 8122309587,
+     "pull_request": 10032,
+     "url": "https://github.com/PennyLaneAI/pennylane/pull/10032",
+     "subject": "fix: privatize 'num_wires' on 'AbstractWires' class (#10032)"
+    }
+   ],
+   "unresolved_commits": [],
+   "measured": 3,
+   "stopped": false,
+   "pennylane_alone": 8128055119,
+   "pennylane_share": 0.8897908600142564
+  }
+ },
+ "problems": [],
+ "run": "51102615288",
+ "recorded_at": "2026-12-22T16:34:27+00:00"
+}
