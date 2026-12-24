@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "key": "catalyst-0.16.0.dev69..catalyst-0.16.0.dev70/variational/qjit/instructions",
+ "name": "0.16.0.dev69--0.16.0.dev70--variational-qjit--instructions",
+ "before": "0.16.0.dev69",
+ "after": "0.16.0.dev70",
+ "cell": "variational/qjit",
+ "metric": "instructions",
+ "first": {
+  "before": 7311667839,
+  "after": 7348546446,
+  "change_pct": 0.5043802291358438
+ },
+ "second": {
+  "before": 7312082489,
+  "after": 7343838654,
+  "change_pct": 0.43429713830188166,
+  "host": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz"
+ },
+ "confirmed": false,
+ "explanation": null,
+ "problems": [],
+ "run": "51617772127",
+ "recorded_at": "2026-12-24T16:06:30+00:00"
+}
